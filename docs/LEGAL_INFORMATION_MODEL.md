@@ -83,3 +83,7 @@ Pin official AKN 3.1 schema and representative permitted source material; compar
 ### Released packages and source-derived controls
 
 [R005](RELEASED_AND_SCOPED_CONTROLS_R005.md) reproduces R004's interoperability results with checksum-verified published Cobalt 9.0.1 and Bluebell 5.0.0 wheels. Released runtime resources present; archive-built resource failures are not generalized. Six manually curated official-source observations support 16/16 executed narrow reference, modality, exception and temporal selection controls, including missing/cyclic/ambiguous evidence. These are same-increment research expectations, not general legal reasoning or independently reviewed accuracy. DILA LEGI/PISTE identified as historical-source candidate.
+
+### Direct source observation and currentness qualification
+
+[R006](DIRECT_SOURCE_OBSERVATIONS_R006.md) reports six retrieved NH/German operative text nodes, six positive source-marker controls and six deliberate alterations detected in the URL-reading control. Distinct publisher update claims, consolidated vs promulgated source status, XML acquisition leads and encoding boundaries are recorded. Hosted DOM control has separately tracked outcomes; no automated legal interpretation, corpus acquisition or independently reviewed accuracy claim.
