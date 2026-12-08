@@ -46,7 +46,7 @@ The repository is public, but **publication alone does not constitute an open-so
 ## Public website
 
 - [Website source](docs/index.html) · [Publishing and maintenance](docs/SITE_PUBLISHING.md)
-- Intended GitHub Pages URL: https://footloose9.github.io/pro-se-legal-assistant/ (publication must be independently verified; source commits alone do not establish deployment).
+- [Public research website](https://footloose9.github.io/pro-se-legal-assistant/) — initial publication verified December 8, 2026. The website is not a release of the legal application.
 
 ## Read the project plan
 
