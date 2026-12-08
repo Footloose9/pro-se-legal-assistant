@@ -87,3 +87,7 @@ Pin official AKN 3.1 schema and representative permitted source material; compar
 ### Direct source observation and currentness qualification
 
 [R006](DIRECT_SOURCE_OBSERVATIONS_R006.md) reports six retrieved NH/German operative text nodes, six positive source-marker controls and six deliberate alterations detected in the URL-reading control. Distinct publisher update claims, consolidated vs promulgated source status, XML acquisition leads and encoding boundaries are recorded. Hosted DOM control has separately tracked outcomes; no automated legal interpretation, corpus acquisition or independently reviewed accuracy claim.
+
+### Structured and semantic retrieval source qualification
+
+[R007](STRUCTURED_ACQUISITION_R007.md) records the actual German DTD and BGB archive-link observations, native-format mapping, and the French public-sector derived LEGI dataset candidate. Binary XML acquisition failed DNS; two targeted dataset filters returned 404. No XML validation or retrieval benchmark claimed. Separate original source identity and legal status from derived chunks, embeddings and similarity; retain source-directed relations and version boundaries.
