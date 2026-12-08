@@ -1,0 +1,1394 @@
+{
+  "summary": {
+    "exact": {
+      "positive": 17,
+      "top1": 2,
+      "complete": 0,
+      "meanRecall": 0.04901960784313725,
+      "negative": 6,
+      "abstained": 6,
+      "wrongCandidates": 1
+    },
+    "lexical": {
+      "positive": 17,
+      "top1": 14,
+      "complete": 13,
+      "meanRecall": 0.9019607843137254,
+      "negative": 6,
+      "abstained": 0,
+      "wrongCandidates": 47
+    },
+    "scoped": {
+      "positive": 17,
+      "top1": 17,
+      "complete": 11,
+      "meanRecall": 0.803921568627451,
+      "negative": 6,
+      "abstained": 6,
+      "wrongCandidates": 0
+    },
+    "expanded": {
+      "positive": 17,
+      "top1": 17,
+      "complete": 17,
+      "meanRecall": 1,
+      "negative": 6,
+      "abstained": 6,
+      "wrongCandidates": 0
+    }
+  },
+  "results": [
+    {
+      "id": "Q01",
+      "method": "exact",
+      "got": [],
+      "expected": [
+        "NH-CRIMINAL"
+      ],
+      "top1": false,
+      "recall": 0,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q01",
+      "method": "lexical",
+      "got": [
+        "NH-CRIMINAL",
+        "NH-MOTOR",
+        "NH-FOUNDATION"
+      ],
+      "expected": [
+        "NH-CRIMINAL"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 2
+    },
+    {
+      "id": "Q01",
+      "method": "scoped",
+      "got": [
+        "NH-CRIMINAL"
+      ],
+      "expected": [
+        "NH-CRIMINAL"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q01",
+      "method": "expanded",
+      "got": [
+        "NH-CRIMINAL"
+      ],
+      "expected": [
+        "NH-CRIMINAL"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q02",
+      "method": "exact",
+      "got": [],
+      "expected": [
+        "NH-FOUNDATION"
+      ],
+      "top1": false,
+      "recall": 0,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q02",
+      "method": "lexical",
+      "got": [
+        "NH-FOUNDATION",
+        "QC-LEGAL-PERSON",
+        "NH-MOTOR"
+      ],
+      "expected": [
+        "NH-FOUNDATION"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 2
+    },
+    {
+      "id": "Q02",
+      "method": "scoped",
+      "got": [
+        "NH-FOUNDATION"
+      ],
+      "expected": [
+        "NH-FOUNDATION"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q02",
+      "method": "expanded",
+      "got": [
+        "NH-FOUNDATION"
+      ],
+      "expected": [
+        "NH-FOUNDATION"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q03",
+      "method": "exact",
+      "got": [],
+      "expected": [
+        "NH-MOTOR",
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "top1": false,
+      "recall": 0,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q03",
+      "method": "lexical",
+      "got": [
+        "NH-MOTOR",
+        "NH-CONTEXT",
+        "NH-CRIMINAL"
+      ],
+      "expected": [
+        "NH-MOTOR",
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "top1": true,
+      "recall": 0.6666666666666666,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 1
+    },
+    {
+      "id": "Q03",
+      "method": "scoped",
+      "got": [
+        "NH-MOTOR"
+      ],
+      "expected": [
+        "NH-MOTOR",
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "top1": true,
+      "recall": 0.3333333333333333,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q03",
+      "method": "expanded",
+      "got": [
+        "NH-MOTOR",
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "expected": [
+        "NH-MOTOR",
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q04",
+      "method": "exact",
+      "got": [],
+      "expected": [
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "top1": false,
+      "recall": 0,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q04",
+      "method": "lexical",
+      "got": [
+        "NH-GENERAL",
+        "NH-CONTEXT",
+        "CA-GENERAL"
+      ],
+      "expected": [
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 1
+    },
+    {
+      "id": "Q04",
+      "method": "scoped",
+      "got": [
+        "NH-GENERAL"
+      ],
+      "expected": [
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "top1": true,
+      "recall": 0.5,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q04",
+      "method": "expanded",
+      "got": [
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "expected": [
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q05",
+      "method": "exact",
+      "got": [],
+      "expected": [
+        "US-GENERAL"
+      ],
+      "top1": false,
+      "recall": 0,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q05",
+      "method": "lexical",
+      "got": [
+        "US-GENERAL",
+        "FR-CAPACITY-2016",
+        "CA-GENERAL"
+      ],
+      "expected": [
+        "US-GENERAL"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 2
+    },
+    {
+      "id": "Q05",
+      "method": "scoped",
+      "got": [
+        "US-GENERAL"
+      ],
+      "expected": [
+        "US-GENERAL"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q05",
+      "method": "expanded",
+      "got": [
+        "US-GENERAL"
+      ],
+      "expected": [
+        "US-GENERAL"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q06",
+      "method": "exact",
+      "got": [],
+      "expected": [
+        "UK-GENERAL"
+      ],
+      "top1": false,
+      "recall": 0,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q06",
+      "method": "lexical",
+      "got": [
+        "UK-GENERAL",
+        "NH-CRIMINAL",
+        "NH-GENERAL"
+      ],
+      "expected": [
+        "UK-GENERAL"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 2
+    },
+    {
+      "id": "Q06",
+      "method": "scoped",
+      "got": [
+        "UK-GENERAL"
+      ],
+      "expected": [
+        "UK-GENERAL"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q06",
+      "method": "expanded",
+      "got": [
+        "UK-GENERAL"
+      ],
+      "expected": [
+        "UK-GENERAL"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q07",
+      "method": "exact",
+      "got": [],
+      "expected": [
+        "CA-GENERAL"
+      ],
+      "top1": false,
+      "recall": 0,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q07",
+      "method": "lexical",
+      "got": [
+        "CA-GENERAL",
+        "UK-GENERAL",
+        "US-GENERAL"
+      ],
+      "expected": [
+        "CA-GENERAL"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 2
+    },
+    {
+      "id": "Q07",
+      "method": "scoped",
+      "got": [
+        "CA-GENERAL"
+      ],
+      "expected": [
+        "CA-GENERAL"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q07",
+      "method": "expanded",
+      "got": [
+        "CA-GENERAL"
+      ],
+      "expected": [
+        "CA-GENERAL"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q08",
+      "method": "exact",
+      "got": [],
+      "expected": [
+        "DE-PERSON"
+      ],
+      "top1": false,
+      "recall": 0,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q08",
+      "method": "lexical",
+      "got": [
+        "DE-PERSON",
+        "QC-HUMAN",
+        "DE-CAPACITY"
+      ],
+      "expected": [
+        "DE-PERSON"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 2
+    },
+    {
+      "id": "Q08",
+      "method": "scoped",
+      "got": [
+        "DE-PERSON"
+      ],
+      "expected": [
+        "DE-PERSON"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q08",
+      "method": "expanded",
+      "got": [
+        "DE-PERSON"
+      ],
+      "expected": [
+        "DE-PERSON"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q09",
+      "method": "exact",
+      "got": [],
+      "expected": [
+        "DE-CAPACITY"
+      ],
+      "top1": false,
+      "recall": 0,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q09",
+      "method": "lexical",
+      "got": [
+        "DE-CAPACITY",
+        "DE-PERSON",
+        "FR-CAPACITY-2018"
+      ],
+      "expected": [
+        "DE-CAPACITY"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 2
+    },
+    {
+      "id": "Q09",
+      "method": "scoped",
+      "got": [
+        "DE-CAPACITY"
+      ],
+      "expected": [
+        "DE-CAPACITY"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q09",
+      "method": "expanded",
+      "got": [
+        "DE-CAPACITY"
+      ],
+      "expected": [
+        "DE-CAPACITY"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q10",
+      "method": "exact",
+      "got": [],
+      "expected": [
+        "DE-CONSENT"
+      ],
+      "top1": false,
+      "recall": 0,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q10",
+      "method": "lexical",
+      "got": [
+        "DE-CONSENT",
+        "DE-APPROVAL"
+      ],
+      "expected": [
+        "DE-CONSENT"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 1
+    },
+    {
+      "id": "Q10",
+      "method": "scoped",
+      "got": [
+        "DE-CONSENT"
+      ],
+      "expected": [
+        "DE-CONSENT"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q10",
+      "method": "expanded",
+      "got": [
+        "DE-CONSENT"
+      ],
+      "expected": [
+        "DE-CONSENT"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q11",
+      "method": "exact",
+      "got": [],
+      "expected": [
+        "DE-APPROVAL"
+      ],
+      "top1": false,
+      "recall": 0,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q11",
+      "method": "lexical",
+      "got": [
+        "DE-APPROVAL",
+        "DE-CONSENT",
+        "FR-CAPACITY-2018"
+      ],
+      "expected": [
+        "DE-APPROVAL"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 2
+    },
+    {
+      "id": "Q11",
+      "method": "scoped",
+      "got": [
+        "DE-APPROVAL"
+      ],
+      "expected": [
+        "DE-APPROVAL"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q11",
+      "method": "expanded",
+      "got": [
+        "DE-APPROVAL"
+      ],
+      "expected": [
+        "DE-APPROVAL"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q12",
+      "method": "exact",
+      "got": [],
+      "expected": [
+        "DE-PERFORMANCE"
+      ],
+      "top1": false,
+      "recall": 0,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q12",
+      "method": "lexical",
+      "got": [
+        "DE-PERFORMANCE",
+        "DE-CONSENT",
+        "FR-CAPACITY-2016"
+      ],
+      "expected": [
+        "DE-PERFORMANCE"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 2
+    },
+    {
+      "id": "Q12",
+      "method": "scoped",
+      "got": [
+        "DE-PERFORMANCE"
+      ],
+      "expected": [
+        "DE-PERFORMANCE"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q12",
+      "method": "expanded",
+      "got": [
+        "DE-PERFORMANCE"
+      ],
+      "expected": [
+        "DE-PERFORMANCE"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q13",
+      "method": "exact",
+      "got": [],
+      "expected": [
+        "FR-CAPACITY-2016",
+        "FR-TRANSITION"
+      ],
+      "top1": false,
+      "recall": 0,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q13",
+      "method": "lexical",
+      "got": [
+        "CA-GENERAL",
+        "FR-TRANSITION",
+        "FR-CAPACITY-2018"
+      ],
+      "expected": [
+        "FR-CAPACITY-2016",
+        "FR-TRANSITION"
+      ],
+      "top1": false,
+      "recall": 0.5,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 2
+    },
+    {
+      "id": "Q13",
+      "method": "scoped",
+      "got": [
+        "FR-CAPACITY-2016"
+      ],
+      "expected": [
+        "FR-CAPACITY-2016",
+        "FR-TRANSITION"
+      ],
+      "top1": true,
+      "recall": 0.5,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q13",
+      "method": "expanded",
+      "got": [
+        "FR-CAPACITY-2016",
+        "FR-TRANSITION"
+      ],
+      "expected": [
+        "FR-CAPACITY-2016",
+        "FR-TRANSITION"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q14",
+      "method": "exact",
+      "got": [],
+      "expected": [
+        "FR-CAPACITY-2018",
+        "FR-TRANSITION"
+      ],
+      "top1": false,
+      "recall": 0,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q14",
+      "method": "lexical",
+      "got": [
+        "CA-GENERAL",
+        "FR-TRANSITION",
+        "FR-CAPACITY-2018"
+      ],
+      "expected": [
+        "FR-CAPACITY-2018",
+        "FR-TRANSITION"
+      ],
+      "top1": false,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 1
+    },
+    {
+      "id": "Q14",
+      "method": "scoped",
+      "got": [
+        "FR-CAPACITY-2018"
+      ],
+      "expected": [
+        "FR-CAPACITY-2018",
+        "FR-TRANSITION"
+      ],
+      "top1": true,
+      "recall": 0.5,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q14",
+      "method": "expanded",
+      "got": [
+        "FR-CAPACITY-2018",
+        "FR-TRANSITION"
+      ],
+      "expected": [
+        "FR-CAPACITY-2018",
+        "FR-TRANSITION"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q15",
+      "method": "exact",
+      "got": [],
+      "expected": [
+        "QC-AUTHORITY"
+      ],
+      "top1": false,
+      "recall": 0,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q15",
+      "method": "lexical",
+      "got": [
+        "QC-AUTHORITY",
+        "QC-LEGAL-PERSON",
+        "FR-CAPACITY-2018"
+      ],
+      "expected": [
+        "QC-AUTHORITY"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 2
+    },
+    {
+      "id": "Q15",
+      "method": "scoped",
+      "got": [
+        "QC-AUTHORITY"
+      ],
+      "expected": [
+        "QC-AUTHORITY"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q15",
+      "method": "expanded",
+      "got": [
+        "QC-AUTHORITY"
+      ],
+      "expected": [
+        "QC-AUTHORITY"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q16",
+      "method": "exact",
+      "got": [],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": true,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q16",
+      "method": "lexical",
+      "got": [
+        "NH-MOTOR",
+        "NH-CRIMINAL",
+        "US-GENERAL"
+      ],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": false,
+      "wrongCandidates": 3
+    },
+    {
+      "id": "Q16",
+      "method": "scoped",
+      "got": [],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": true,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q16",
+      "method": "expanded",
+      "got": [],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": true,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q17",
+      "method": "exact",
+      "got": [],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": true,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q17",
+      "method": "lexical",
+      "got": [
+        "FR-CAPACITY-2018",
+        "FR-CAPACITY-2016",
+        "FR-TRANSITION"
+      ],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": false,
+      "wrongCandidates": 3
+    },
+    {
+      "id": "Q17",
+      "method": "scoped",
+      "got": [],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": true,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q17",
+      "method": "expanded",
+      "got": [],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": true,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q18",
+      "method": "exact",
+      "got": [],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": true,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q18",
+      "method": "lexical",
+      "got": [
+        "FR-CAPACITY-2018",
+        "FR-CAPACITY-2016",
+        "FR-TRANSITION"
+      ],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": false,
+      "wrongCandidates": 3
+    },
+    {
+      "id": "Q18",
+      "method": "scoped",
+      "got": [],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": true,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q18",
+      "method": "expanded",
+      "got": [],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": true,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q19",
+      "method": "exact",
+      "got": [],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": true,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q19",
+      "method": "lexical",
+      "got": [
+        "FR-TRANSITION",
+        "FR-CAPACITY-2018",
+        "QC-LEGAL-PERSON"
+      ],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": false,
+      "wrongCandidates": 3
+    },
+    {
+      "id": "Q19",
+      "method": "scoped",
+      "got": [],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": true,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q19",
+      "method": "expanded",
+      "got": [],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": true,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q20",
+      "method": "exact",
+      "got": [],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": true,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q20",
+      "method": "lexical",
+      "got": [
+        "US-GENERAL",
+        "NH-MOTOR",
+        "NH-CRIMINAL"
+      ],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": false,
+      "wrongCandidates": 3
+    },
+    {
+      "id": "Q20",
+      "method": "scoped",
+      "got": [],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": true,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q20",
+      "method": "expanded",
+      "got": [],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": true,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q21",
+      "method": "exact",
+      "got": [],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": true,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q21",
+      "method": "lexical",
+      "got": [
+        "CA-GENERAL",
+        "FR-CAPACITY-2018",
+        "DE-APPROVAL"
+      ],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": false,
+      "wrongCandidates": 3
+    },
+    {
+      "id": "Q21",
+      "method": "scoped",
+      "got": [],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": true,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q21",
+      "method": "expanded",
+      "got": [],
+      "expected": [],
+      "top1": null,
+      "recall": null,
+      "complete": null,
+      "abstain": true,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q22",
+      "method": "exact",
+      "got": [
+        "FR-CAPACITY-2016",
+        "FR-CAPACITY-2018"
+      ],
+      "expected": [
+        "FR-CAPACITY-2016",
+        "FR-TRANSITION"
+      ],
+      "top1": true,
+      "recall": 0.5,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 1
+    },
+    {
+      "id": "Q22",
+      "method": "lexical",
+      "got": [
+        "FR-CAPACITY-2018",
+        "FR-CAPACITY-2016",
+        "QC-LEGAL-PERSON"
+      ],
+      "expected": [
+        "FR-CAPACITY-2016",
+        "FR-TRANSITION"
+      ],
+      "top1": false,
+      "recall": 0.5,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 2
+    },
+    {
+      "id": "Q22",
+      "method": "scoped",
+      "got": [
+        "FR-CAPACITY-2016"
+      ],
+      "expected": [
+        "FR-CAPACITY-2016",
+        "FR-TRANSITION"
+      ],
+      "top1": true,
+      "recall": 0.5,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q22",
+      "method": "expanded",
+      "got": [
+        "FR-CAPACITY-2016",
+        "FR-TRANSITION"
+      ],
+      "expected": [
+        "FR-CAPACITY-2016",
+        "FR-TRANSITION"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q23",
+      "method": "exact",
+      "got": [
+        "NH-MOTOR"
+      ],
+      "expected": [
+        "NH-MOTOR",
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "top1": true,
+      "recall": 0.3333333333333333,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q23",
+      "method": "lexical",
+      "got": [
+        "NH-MOTOR",
+        "NH-CONTEXT",
+        "NH-CRIMINAL"
+      ],
+      "expected": [
+        "NH-MOTOR",
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "top1": true,
+      "recall": 0.6666666666666666,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 1
+    },
+    {
+      "id": "Q23",
+      "method": "scoped",
+      "got": [
+        "NH-MOTOR"
+      ],
+      "expected": [
+        "NH-MOTOR",
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "top1": true,
+      "recall": 0.3333333333333333,
+      "complete": false,
+      "abstain": null,
+      "wrongCandidates": 0
+    },
+    {
+      "id": "Q23",
+      "method": "expanded",
+      "got": [
+        "NH-MOTOR",
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "expected": [
+        "NH-MOTOR",
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "top1": true,
+      "recall": 1,
+      "complete": true,
+      "abstain": null,
+      "wrongCandidates": 0
+    }
+  ]
+}

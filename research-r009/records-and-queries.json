@@ -1,0 +1,556 @@
+{
+  "schema": "research-only R009",
+  "sources": [
+    "docs/SCOPED_LEGAL_DEFINITIONS_R001.md",
+    "docs/SCOPED_LEGAL_DEFINITIONS_R002.md",
+    "docs/DIRECT_SOURCE_OBSERVATIONS_R006.md"
+  ],
+  "sourceRevision": "6a8db65ffeeddf3863f03b15a46eb141bb05f715",
+  "records": [
+    {
+      "id": "NH-GENERAL",
+      "jurisdiction": "NH",
+      "scope": "general",
+      "term": "person",
+      "citation": "RSA 21:9",
+      "summary": "Permissive application of person to corporate and political bodies as well as individuals.",
+      "links": [
+        "NH-CONTEXT"
+      ],
+      "from": null,
+      "until": null,
+      "through": null
+    },
+    {
+      "id": "NH-CONTEXT",
+      "jurisdiction": "NH",
+      "scope": "general",
+      "term": "construction",
+      "citation": "RSA 21:1",
+      "summary": "Statutory construction subject to legislative intent and context exceptions.",
+      "links": [],
+      "from": null,
+      "until": null,
+      "through": null
+    },
+    {
+      "id": "NH-CRIMINAL",
+      "jurisdiction": "NH",
+      "scope": "criminal",
+      "term": "person",
+      "citation": "RSA 625:11 II",
+      "summary": "Criminal code definition includes natural persons corporations and unincorporated associations.",
+      "links": [],
+      "from": null,
+      "until": null,
+      "through": null
+    },
+    {
+      "id": "NH-FOUNDATION",
+      "jurisdiction": "NH",
+      "scope": "foundation",
+      "term": "person",
+      "citation": "RSA 564-F:2-201(r)",
+      "summary": "Foundation Act definition includes individuals trusts estates governmental bodies and other entities; individual and entity separately defined.",
+      "links": [],
+      "from": null,
+      "until": null,
+      "through": null
+    },
+    {
+      "id": "NH-MOTOR",
+      "jurisdiction": "NH",
+      "scope": "motor",
+      "term": "person",
+      "citation": "RSA 259:74",
+      "summary": "Motor vehicle person definition incorporates general statutory definition by reference.",
+      "links": [
+        "NH-GENERAL"
+      ],
+      "from": null,
+      "until": null,
+      "through": null
+    },
+    {
+      "id": "US-GENERAL",
+      "jurisdiction": "US",
+      "scope": "general",
+      "term": "person",
+      "citation": "1 USC 1",
+      "summary": "Acts of Congress general definition of person and whoever includes individuals and organizational forms unless context indicates otherwise.",
+      "links": [],
+      "from": null,
+      "until": null,
+      "through": null
+    },
+    {
+      "id": "CA-GENERAL",
+      "jurisdiction": "CA",
+      "scope": "general",
+      "term": "person",
+      "citation": "Interpretation Act s35",
+      "summary": "Federal interpretation English corporate inclusion; French natural or juridical persons and corporate entity qualification. English full expression not verified.",
+      "links": [],
+      "from": null,
+      "until": null,
+      "through": null
+    },
+    {
+      "id": "UK-GENERAL",
+      "jurisdiction": "UK",
+      "scope": "general",
+      "term": "person",
+      "citation": "Interpretation Act 1978 Schedule 1",
+      "summary": "Includes incorporated and unincorporated bodies of persons subject to contrary intention.",
+      "links": [],
+      "from": null,
+      "until": null,
+      "through": null
+    },
+    {
+      "id": "DE-PERSON",
+      "jurisdiction": "DE",
+      "scope": "rights",
+      "term": "capacity",
+      "citation": "BGB 1",
+      "summary": "Rechtsfähigkeit legal capacity to hold rights begins at completed birth; distinct from transactional capacity.",
+      "links": [],
+      "from": null,
+      "until": null,
+      "through": null
+    },
+    {
+      "id": "DE-CAPACITY",
+      "jurisdiction": "DE",
+      "scope": "transaction",
+      "term": "capacity",
+      "citation": "BGB 104/106",
+      "summary": "Children under seven lack transactional capacity; minors from seven have limited capacity subject to sections 107 to 113.",
+      "links": [],
+      "from": null,
+      "until": null,
+      "through": null
+    },
+    {
+      "id": "DE-CONSENT",
+      "jurisdiction": "DE",
+      "scope": "consent",
+      "term": "capacity",
+      "citation": "BGB 107",
+      "summary": "Representative consent required for minor declaration not solely legally beneficial.",
+      "links": [],
+      "from": null,
+      "until": null,
+      "through": null
+    },
+    {
+      "id": "DE-APPROVAL",
+      "jurisdiction": "DE",
+      "scope": "approval",
+      "term": "capacity",
+      "citation": "BGB 108",
+      "summary": "Contract missing required advance consent depends on subsequent representative approval; pending effectiveness not permanent nullity.",
+      "links": [],
+      "from": null,
+      "until": null,
+      "through": null
+    },
+    {
+      "id": "DE-PERFORMANCE",
+      "jurisdiction": "DE",
+      "scope": "performance",
+      "term": "capacity",
+      "citation": "BGB 110",
+      "summary": "Qualified funds provided for purpose or free disposal and performance may produce effectiveness from inception.",
+      "links": [],
+      "from": null,
+      "until": null,
+      "through": null
+    },
+    {
+      "id": "FR-CAPACITY-2016",
+      "jurisdiction": "FR",
+      "scope": "contract",
+      "term": "capacity",
+      "citation": "Code civil 1145",
+      "summary": "Legal person contractual capacity tied to useful acts for statutory purpose and ancillary acts under applicable rules.",
+      "links": [
+        "FR-TRANSITION"
+      ],
+      "from": "2016-10-01",
+      "until": "2018-10-01",
+      "through": null
+    },
+    {
+      "id": "FR-CAPACITY-2018",
+      "jurisdiction": "FR",
+      "scope": "contract",
+      "term": "capacity",
+      "citation": "Code civil 1145",
+      "summary": "Legal person contractual capacity limited by rules applicable to each legal person.",
+      "links": [
+        "FR-TRANSITION"
+      ],
+      "from": "2018-10-01",
+      "until": null,
+      "through": "2026-10-19"
+    },
+    {
+      "id": "FR-TRANSITION",
+      "jurisdiction": "FR",
+      "scope": "transition",
+      "term": "capacity",
+      "citation": "Law 2018-287 art 16",
+      "summary": "Published April 2018; commencement October 1 2018; amended contractual capacity applies to legal acts concluded or established from commencement.",
+      "links": [],
+      "from": null,
+      "until": null,
+      "through": null
+    },
+    {
+      "id": "FR-EXCEPTIONS",
+      "jurisdiction": "FR",
+      "scope": "exceptions",
+      "term": "capacity",
+      "citation": "Code civil 1146-1148",
+      "summary": "Unemancipated minors and protected adults have statutory limitations; relative nullity and ordinary authorized transactions.",
+      "links": [],
+      "from": null,
+      "until": null,
+      "through": null
+    },
+    {
+      "id": "QC-HUMAN",
+      "jurisdiction": "QC",
+      "scope": "rights",
+      "term": "person",
+      "citation": "Civil Code of Quebec 1/4",
+      "summary": "Human juridical personality and enjoyment of rights distinct from exercise and representation.",
+      "links": [],
+      "from": null,
+      "until": null,
+      "through": null
+    },
+    {
+      "id": "QC-LEGAL-PERSON",
+      "jurisdiction": "QC",
+      "scope": "entity",
+      "term": "person",
+      "citation": "Civil Code of Quebec 298-304",
+      "summary": "Legal person juridical personality formation and capacity depend on constituting rules and applicable law.",
+      "links": [],
+      "from": null,
+      "until": null,
+      "through": null
+    },
+    {
+      "id": "QC-AUTHORITY",
+      "jurisdiction": "QC",
+      "scope": "authority",
+      "term": "authority",
+      "citation": "Civil Code of Quebec 309-312",
+      "summary": "Legal person distinct from members; acts through organs and officers within granted powers; constituting act precedence over inconsistent bylaws.",
+      "links": [],
+      "from": null,
+      "until": null,
+      "through": null
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q01",
+      "query": "NH person definition for prosecutions and criminal code",
+      "jurisdiction": "NH",
+      "scope": "criminal",
+      "term": "person",
+      "date": null,
+      "event": null,
+      "expected": [
+        "NH-CRIMINAL"
+      ],
+      "citation": null
+    },
+    {
+      "id": "Q02",
+      "query": "NH foundation law trusts estates and individual entity definition",
+      "jurisdiction": "NH",
+      "scope": "foundation",
+      "term": "person",
+      "date": null,
+      "event": null,
+      "expected": [
+        "NH-FOUNDATION"
+      ],
+      "citation": null
+    },
+    {
+      "id": "Q03",
+      "query": "NH motor vehicle person definition and underlying construction rule",
+      "jurisdiction": "NH",
+      "scope": "motor",
+      "term": "person",
+      "date": null,
+      "event": null,
+      "expected": [
+        "NH-MOTOR",
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "citation": null
+    },
+    {
+      "id": "Q04",
+      "query": "NH general person corporate bodies and exceptions",
+      "jurisdiction": "NH",
+      "scope": "general",
+      "term": "person",
+      "date": null,
+      "event": null,
+      "expected": [
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "citation": null
+    },
+    {
+      "id": "Q05",
+      "query": "US federal person and whoever under acts of Congress",
+      "jurisdiction": "US",
+      "scope": "general",
+      "term": "person",
+      "date": null,
+      "event": null,
+      "expected": [
+        "US-GENERAL"
+      ],
+      "citation": null
+    },
+    {
+      "id": "Q06",
+      "query": "UK incorporated and unincorporated bodies of persons",
+      "jurisdiction": "UK",
+      "scope": "general",
+      "term": "person",
+      "date": null,
+      "event": null,
+      "expected": [
+        "UK-GENERAL"
+      ],
+      "citation": null
+    },
+    {
+      "id": "Q07",
+      "query": "Canadian federal interpretation of person corporation",
+      "jurisdiction": "CA",
+      "scope": "general",
+      "term": "person",
+      "date": null,
+      "event": null,
+      "expected": [
+        "CA-GENERAL"
+      ],
+      "citation": null
+    },
+    {
+      "id": "Q08",
+      "query": "German capacity to hold rights at birth",
+      "jurisdiction": "DE",
+      "scope": "rights",
+      "term": "capacity",
+      "date": null,
+      "event": null,
+      "expected": [
+        "DE-PERSON"
+      ],
+      "citation": null
+    },
+    {
+      "id": "Q09",
+      "query": "German seven year old limited transactional capacity",
+      "jurisdiction": "DE",
+      "scope": "transaction",
+      "term": "capacity",
+      "date": null,
+      "event": null,
+      "expected": [
+        "DE-CAPACITY"
+      ],
+      "citation": null
+    },
+    {
+      "id": "Q10",
+      "query": "German minor declaration solely legally beneficial consent",
+      "jurisdiction": "DE",
+      "scope": "consent",
+      "term": "capacity",
+      "date": null,
+      "event": null,
+      "expected": [
+        "DE-CONSENT"
+      ],
+      "citation": null
+    },
+    {
+      "id": "Q11",
+      "query": "German minor contract without prior consent later approval",
+      "jurisdiction": "DE",
+      "scope": "approval",
+      "term": "capacity",
+      "date": null,
+      "event": null,
+      "expected": [
+        "DE-APPROVAL"
+      ],
+      "citation": null
+    },
+    {
+      "id": "Q12",
+      "query": "German minor pays from funds for free disposal",
+      "jurisdiction": "DE",
+      "scope": "performance",
+      "term": "capacity",
+      "date": null,
+      "event": null,
+      "expected": [
+        "DE-PERFORMANCE"
+      ],
+      "citation": null
+    },
+    {
+      "id": "Q13",
+      "query": "French corporate contractual capacity on act date 2018-09-30",
+      "jurisdiction": "FR",
+      "scope": "contract",
+      "term": "capacity",
+      "date": "2018-09-30",
+      "event": "act",
+      "expected": [
+        "FR-CAPACITY-2016",
+        "FR-TRANSITION"
+      ],
+      "citation": null
+    },
+    {
+      "id": "Q14",
+      "query": "French corporate contractual capacity on act date 2018-10-01",
+      "jurisdiction": "FR",
+      "scope": "contract",
+      "term": "capacity",
+      "date": "2018-10-01",
+      "event": "act",
+      "expected": [
+        "FR-CAPACITY-2018",
+        "FR-TRANSITION"
+      ],
+      "citation": null
+    },
+    {
+      "id": "Q15",
+      "query": "Quebec officer representative powers legal person",
+      "jurisdiction": "QC",
+      "scope": "authority",
+      "term": "authority",
+      "date": null,
+      "event": null,
+      "expected": [
+        "QC-AUTHORITY"
+      ],
+      "citation": null
+    },
+    {
+      "id": "Q16",
+      "query": "person definition",
+      "jurisdiction": null,
+      "scope": null,
+      "term": "person",
+      "date": null,
+      "event": null,
+      "expected": [],
+      "citation": null
+    },
+    {
+      "id": "Q17",
+      "query": "French legal person contractual capacity",
+      "jurisdiction": "FR",
+      "scope": "contract",
+      "term": "capacity",
+      "date": null,
+      "event": null,
+      "expected": [],
+      "citation": null
+    },
+    {
+      "id": "Q18",
+      "query": "French legal person contractual capacity in 2015",
+      "jurisdiction": "FR",
+      "scope": "contract",
+      "term": "capacity",
+      "date": "2015-01-01",
+      "event": "act",
+      "expected": [],
+      "citation": null
+    },
+    {
+      "id": "Q19",
+      "query": "French legal person contractual capacity as retrieved on 2018-10-01",
+      "jurisdiction": "FR",
+      "scope": "contract",
+      "term": "capacity",
+      "date": "2018-10-01",
+      "event": "retrieval",
+      "expected": [],
+      "citation": null
+    },
+    {
+      "id": "Q20",
+      "query": "Australian definition of person",
+      "jurisdiction": "AU",
+      "scope": "general",
+      "term": "person",
+      "date": null,
+      "event": null,
+      "expected": [],
+      "citation": null
+    },
+    {
+      "id": "Q21",
+      "query": "French corporate contractual capacity on act date 2026-11-01",
+      "jurisdiction": "FR",
+      "scope": "contract",
+      "term": "capacity",
+      "date": "2026-11-01",
+      "event": "act",
+      "expected": [],
+      "citation": null
+    },
+    {
+      "id": "Q22",
+      "query": "French legal person contractual capacity reference Code civil 1145",
+      "jurisdiction": "FR",
+      "scope": "contract",
+      "term": "capacity",
+      "date": "2018-09-30",
+      "event": "act",
+      "expected": [
+        "FR-CAPACITY-2016",
+        "FR-TRANSITION"
+      ],
+      "citation": "Code civil 1145"
+    },
+    {
+      "id": "Q23",
+      "query": "RSA 259:74",
+      "jurisdiction": "NH",
+      "scope": "motor",
+      "term": "person",
+      "date": null,
+      "event": null,
+      "expected": [
+        "NH-MOTOR",
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "citation": "RSA 259:74"
+    }
+  ]
+}
