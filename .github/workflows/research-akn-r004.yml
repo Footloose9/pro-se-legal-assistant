@@ -1,0 +1,22 @@
+name: Isolated AKN conformance research R004
+on:
+  push:
+    branches: [research/akn-conformance-r004-isolated]
+permissions: {}
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Fetch public research sources and run bounded test
+        shell: bash
+        run: |
+          set -euo pipefail
+          work="$(mktemp -d)"
+          cd "$work"
+          curl --fail --silent --show-error --location --max-time 40 "https://raw.githubusercontent.com/Footloose9/pro-se-legal-assistant/${GITHUB_SHA}/research-r004/specimen.xml" -o specimen.xml
+          curl --fail --silent --show-error --location --max-time 40 "https://raw.githubusercontent.com/Footloose9/pro-se-legal-assistant/${GITHUB_SHA}/research-r004/check.py" -o check.py
+          python3 -m venv venv
+          source venv/bin/activate
+          python -m pip install --disable-pip-version-check 'lxml==5.4.0' 'iso8601==2.1.0' 'https://github.com/laws-africa/cobalt/archive/cfae024569f5276d5b2c90bda405d8682efc6dde.tar.gz' 'https://github.com/laws-africa/bluebell/archive/e46417fdee2bbfa6d1967e870033215bb9c6c42f.tar.gz'
+          python check.py
