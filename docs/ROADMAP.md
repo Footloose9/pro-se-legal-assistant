@@ -1,17 +1,18 @@
 # Public roadmap
 
-**Research proposal; no functioning product is represented.** Public milestones may change as the implementation is tested.
+**Application research proposal; the public research website and fictional educational example are available, but no legal application has been released.** Public milestones may change as the implementation is tested.
 
 ## R0 — Public project foundation
 - [x] Establish a distinct public GitHub repository with accurate early-development status.
 - [x] Document mission, confidentiality boundary, initial scope, candidate upstream resources, and verification criteria.
+- [x] Publish the public research website and bounded fictional educational example; see [publication evidence](SITE_PUBLISHING.md).
 - [ ] Settle the public code license, third-party reuse obligations, and public/private source provenance review.
 - [ ] Define a contributor privacy policy, release governance and local-first threat model.
 
 ## R1 — Evidence and jurisdiction groundwork
 - [ ] Identify current official-source endpoints and permitted public-domain or licensed corpora.
 - [ ] Record courts, jurisdiction, authority type, publication date, effective date, and later-treatment limits.
-- [ ] Build a frozen **synthetic** test corpus; include fake case citations, contradictory quotes, stale rules, and missing sources.
+- [ ] Build a frozen **synthetic** test corpus; include fabricated case citations, inaccurate quotations, superseded rules, and missing sources.
 - [ ] Establish reproducible extraction, retrieval, verification, and human-review rubrics.
 
 **Acceptance:** each source has traceable provenance; known false/unknown citations are never reported as verified.

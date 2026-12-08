@@ -8,7 +8,7 @@ Self-represented litigants, public-interest researchers, educators, and develope
 
 ## Candidate first jurisdiction
 
-New Hampshire state courts and the U.S. District Court for the District of New Hampshire are the **proposed first pilot**, with a later jurisdiction-neutral architecture. These are different legal systems with different procedures. This is a proposal, not a claim that any NH rule or procedure has been implemented.
+New Hampshire state courts and the U.S. District Court for the District of New Hampshire are the **proposed first pilot**, within a globally extensible architecture designed from the outset. These courts exercise distinct jurisdictions and operate under different procedural requirements. This is a proposal, not a claim that any NH rule or procedure has been implemented.
 
 Relevant starting sources:
 - New Hampshire statutes: https://gc.nh.gov/rsa/html/indexes/default.aspx (inspect legislative amendments and date of law).
@@ -22,7 +22,7 @@ Always establish court, governing jurisdiction, procedural posture, issue, and r
 
 1. Browse official source links and read exact primary-law passages, including date and jurisdiction context.
 2. Search legal citations and identify references that cannot be resolved to actual authority.
-3. Organize evidence with source, exhibit, page, date, and allegation-versus-proof distinction.
+3. Organize evidence with source, exhibit, page, date, and explicit distinctions among allegations, evidence, inferences and findings.
 4. Prepare a structured *editable draft* for human inspection, including opposing positions and known limitations.
 5. Produce a filing-preparation checklist pointing to actual court rules and forms, without filing on the user's behalf.
 
@@ -37,4 +37,4 @@ Always establish court, governing jurisdiction, procedural posture, issue, and r
 
 ## Definition of first useful release
 
-An independently installable, publicly licensed package that runs without the developer's private software and can (a) handle synthetic or cleared source documents; (b) identify and verify a bounded class of legal citations; (c) label unverified or outdated references; (d) export a user-reviewable research note; and (e) pass independently checkable negative tests. No date promised.
+An independently installable, publicly licensed package that runs without the developer's private software and can (a) handle synthetic or cleared source documents; (b) identify and verify a bounded class of legal citations; (c) label unverified or outdated references; (d) export a user-reviewable research note; and (e) pass independently verifiable negative tests. No date promised.

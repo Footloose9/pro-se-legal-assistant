@@ -1,21 +1,21 @@
 # Pro Se Legal Assistant
 ### Open Legal Brain · Public research and development
 
-**Status: early-stage public project.** This repository currently contains a project charter, research references, safety criteria, and a roadmap. **It does not yet contain a functioning legal assistant, verified legal-research engine, court filing service, or usable software release.**
+**Status: early-stage public project.** This repository contains a public research website, a fictional educational demonstration, a project charter, research references, verification requirements and a development roadmap. **It does not yet contain a functioning legal assistant, verified legal-research engine, court filing service, or usable software release.**
 
 ## Purpose
 
-Pro Se Legal Assistant is a proposed **free, open-source, privacy-conscious legal research and document-preparation tool** for people who represent themselves in legal proceedings. The objective is to make legal materials more accessible and help users prepare work that they can inspect, verify, revise, and submit themselves.
+Open Legal Brain is a public research and development initiative dedicated to creating **free, open-source, privacy-conscious legal research and document-preparation software** for self-represented litigants worldwide. Our mission is to make legal information more accessible, intelligible and independently verifiable, so individuals can better understand their rights, obligations and available legal remedies. We seek to support informed judgment and user-controlled preparation of legal documents.
 
-The intended architecture is globally extensible, with **New Hampshire state courts and the U.S. District Court for the District of New Hampshire** proposed as the initial pilot. Each jurisdiction requires its own source, authority, language, temporal and procedural validation. No jurisdiction is yet supported by a released application.
+The intended architecture is globally extensible, with **New Hampshire state courts and the U.S. District Court for the District of New Hampshire** proposed as the initial pilot. Each jurisdiction requires its own source, authority, language, applicable-date and procedural validation. No jurisdiction is yet supported by a released application.
 
 ## What we aim to develop
 
 - **Legal-source research:** locate statutes, rules, opinions, and authoritative court instructions, showing jurisdiction, date, and provenance.
-- **Citation and quotation checks:** distinguish citation extraction from actual source verification; identify nonexistent, inaccurate, ambiguous, superseded, or unavailable authorities.
+- **Citation and quotation verification:** distinguish citation extraction from actual source verification; identify nonexistent, inaccurate, ambiguous, superseded, or unavailable authorities.
 - **Evidence and chronology tools:** organize user-provided documents and distinguish allegations, evidence, inference, and judicial findings.
 - **Document preparation:** help compose and review briefs, motions, memoranda, and related forms, with editable exports and court-specific checks.
-- **Adversarial issue review:** show potentially controlling adverse authority, material counterarguments, procedural constraints, and uncertainty instead of simply agreeing with a position.
+- **Critical evaluation of legal arguments:** show potentially controlling adverse authority, material counterarguments, procedural constraints, and uncertainty instead of simply agreeing with a position.
 - **Local-first, replaceable AI:** test whether smaller local models combined with verifiable retrieval and conventional software can provide useful results on ordinary computers.
 
 These are **research goals**, not demonstrated capabilities.
@@ -36,6 +36,7 @@ These are **research goals**, not demonstrated capabilities.
 | --- | --- |
 | Public research charter and development roadmap | Published |
 | Source, privacy, and verification requirements | Published |
+| Public research website and fictional definition example | Published; educational example only |
 | Legal citation extraction or source-verification implementation | **Not implemented here** |
 | Case document organizer or brief drafting application | **Not implemented here** |
 | Downloadable release, hosted service, or court-filing integration | **Not available** |
