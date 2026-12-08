@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Read privacy and contribution requirements first
+    url: https://github.com/Footloose9/pro-se-legal-assistant/blob/main/CONTRIBUTING.md
+    about: Public issues must use fictional or fully cleared examples. Never share confidential legal records or credentials.
+  - name: Security vulnerability reporting
+    url: https://github.com/Footloose9/pro-se-legal-assistant/security/advisories
+    about: Use private vulnerability reporting, not a public issue, for security problems.
