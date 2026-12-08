@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<research:specimen xmlns:research="urn:example:open-legal-research" xmlns:akn="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" fictional="true">
+  <research:expression work="urn:example:orchard:rule:1" id="old" language="en" from="2020-01-01" until-exclusive="2025-01-01" status="fictional-original">
+    <akn:analysis source="#editor">
+      <akn:definitions source="#editor">
+        <akn:definition eId="d1">
+          <akn:definitionHead href="#term1"/>
+          <akn:definitionBody href="#body1"/>
+          <akn:scope><research:restriction applies-to="rule-1"/></akn:scope>
+        </akn:definition>
+      </akn:definitions>
+    </akn:analysis>
+    <akn:p eId="p1"><akn:def eId="term1">vehicle</akn:def> means <akn:defBody eId="body1">a bicycle</akn:defBody>.</akn:p>
+  </research:expression>
+  <research:expression work="urn:example:orchard:rule:1" id="new" language="en" from="2025-01-01" status="fictional-original" previous="old">
+    <akn:analysis source="#editor">
+      <akn:definitions source="#editor">
+        <akn:definition eId="d1">
+          <akn:definitionHead href="#term1"/>
+          <akn:definitionBody href="#body1"/>
+          <akn:scope><research:restriction applies-to="rule-1" excludes="emergency-service"/></akn:scope>
+        </akn:definition>
+      </akn:definitions>
+    </akn:analysis>
+    <akn:p eId="p1"><akn:def eId="term1">vehicle</akn:def> means <akn:defBody eId="body1">a bicycle or cart</akn:defBody>, except in emergency service.</akn:p>
+    <akn:p eId="p2">A permit may be issued under <akn:ref eId="r1" href="#p1">paragraph 1</akn:ref>.</akn:p>
+  </research:expression>
+</research:specimen>

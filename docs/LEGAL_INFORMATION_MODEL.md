@@ -71,3 +71,7 @@ Pin official AKN 3.1 schema and representative permitted source material; compar
 ### Comparative capacity and authority workload
 
 [Research R002](SCOPED_LEGAL_DEFINITIONS_R002.md) extends the initial workload to Germany, France and Québec. It distinguishes capacity to hold rights, transactional capacity, consent, representation, and scoped authority; includes an observed French amendment with an explicit applicability transition, separate translation status, and a preliminary AKN crosswalk. Twelve falsifiers proposed; no implementation or schema-conformance claim.
+
+### Schema qualification and preservation control
+
+[R003](AKN_SCHEMA_QUALIFICATION_R003.md) records a verified source-level gap between official AKN 3.1 and Cobalt's pinned bundled schema (26 additional declared names), exact normalized text fingerprints, and 20/20 narrow XML preservation/mutation checks on an original fictional fragment. No XSD conformance, Cobalt/Bluebell execution, legal semantic model round-trip or native proof claim. Maintain schema-release identity independently of namespace.
