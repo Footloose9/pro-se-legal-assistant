@@ -75,3 +75,7 @@ Pin official AKN 3.1 schema and representative permitted source material; compar
 ### Schema qualification and preservation control
 
 [R003](AKN_SCHEMA_QUALIFICATION_R003.md) records a verified source-level gap between official AKN 3.1 and Cobalt's pinned bundled schema (26 additional declared names), exact normalized text fingerprints, and 20/20 narrow XML preservation/mutation checks on an original fictional fragment. No XSD conformance, Cobalt/Bluebell execution, legal semantic model round-trip or native proof claim. Maintain schema-release identity independently of namespace.
+
+### Executed schema and upstream round-trip qualification
+
+[R004](AKN_CONFORMANCE_R004.md) resolves the R003 schema execution blocker using isolated hosted research runs. Official XSD compilation, six document variants, pinned Cobalt strict/lenient and parse/serialize, and Bluebell Python text round trip were exercised. Cobalt preserved the specimen but rejects the new structures with its bundled schemas; Bluebell retained visible paragraphs but lost complex definition metadata and structured scope, and regenerated anchors without resolving one retained reference. Official validation alone accepts the latter. Preserve these as scoped observations, not general legal verification or native acceptance.
