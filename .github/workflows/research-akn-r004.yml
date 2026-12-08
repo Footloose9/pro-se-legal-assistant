@@ -20,3 +20,8 @@ jobs:
           source venv/bin/activate
           python -m pip install --disable-pip-version-check 'lxml==5.4.0' 'iso8601==2.1.0' 'https://github.com/laws-africa/cobalt/archive/cfae024569f5276d5b2c90bda405d8682efc6dde.tar.gz' 'https://github.com/laws-africa/bluebell/archive/e46417fdee2bbfa6d1967e870033215bb9c6c42f.tar.gz'
           python check.py
+          echo '=== PINNED SOURCE LAYOUT CONTROL ==='
+          mkdir cobalt-source bluebell-source
+          curl --fail --silent --show-error --location --max-time 40 'https://github.com/laws-africa/cobalt/archive/cfae024569f5276d5b2c90bda405d8682efc6dde.tar.gz' | tar -xz --strip-components=1 -C cobalt-source
+          curl --fail --silent --show-error --location --max-time 40 'https://github.com/laws-africa/bluebell/archive/e46417fdee2bbfa6d1967e870033215bb9c6c42f.tar.gz' | tar -xz --strip-components=1 -C bluebell-source
+          PYTHONPATH="$work/cobalt-source:$work/bluebell-source" python check.py
