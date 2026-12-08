@@ -6,7 +6,7 @@
 
 Do **not** publish exploitable vulnerability details, private case files, keys, access tokens, private model prompts, security configurations, or personal identifiers in public issues or pull requests.
 
-When GitHub's **private vulnerability reporting** feature is enabled for this repository, use that private channel. Otherwise, ask the repository owner to establish a private reporting channel **without including exploit details** in the public request. Do not assume that GitHub Issues are confidential.
+**Private vulnerability reporting is enabled for this repository.** Use the repository **Security → Advisories → Report a vulnerability** flow to send details privately. GitHub Issues are public and must not be used for confidential disclosure.
 
 ## Intended future protections
 
