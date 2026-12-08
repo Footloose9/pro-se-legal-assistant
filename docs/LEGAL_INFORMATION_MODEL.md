@@ -79,3 +79,7 @@ Pin official AKN 3.1 schema and representative permitted source material; compar
 ### Executed schema and upstream round-trip qualification
 
 [R004](AKN_CONFORMANCE_R004.md) resolves the R003 schema execution blocker using isolated hosted research runs. Official XSD compilation, six document variants, pinned Cobalt strict/lenient and parse/serialize, and Bluebell Python text round trip were exercised. Cobalt preserved the specimen but rejects the new structures with its bundled schemas; Bluebell retained visible paragraphs but lost complex definition metadata and structured scope, and regenerated anchors without resolving one retained reference. Official validation alone accepts the latter. Preserve these as scoped observations, not general legal verification or native acceptance.
+
+### Released packages and source-derived controls
+
+[R005](RELEASED_AND_SCOPED_CONTROLS_R005.md) reproduces R004's interoperability results with checksum-verified published Cobalt 9.0.1 and Bluebell 5.0.0 wheels. Released runtime resources present; archive-built resource failures are not generalized. Six manually curated official-source observations support 16/16 executed narrow reference, modality, exception and temporal selection controls, including missing/cyclic/ambiguous evidence. These are same-increment research expectations, not general legal reasoning or independently reviewed accuracy. DILA LEGI/PISTE identified as historical-source candidate.
