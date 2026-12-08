@@ -67,3 +67,7 @@ Pin official AKN 3.1 schema and representative permitted source material; compar
 ## Initial real-source research workload
 
 [Scoped legal definitions: person](SCOPED_LEGAL_DEFINITIONS_R001.md) records seven source observations, including a statutory incorporation by reference, scope and modality differences, and two Canadian language expressions. Ten proposed falsifiers remain unexecuted. Use them to challenge the model without claiming implemented verification.
+
+### Comparative capacity and authority workload
+
+[Research R002](SCOPED_LEGAL_DEFINITIONS_R002.md) extends the initial workload to Germany, France and Québec. It distinguishes capacity to hold rights, transactional capacity, consent, representation, and scoped authority; includes an observed French amendment with an explicit applicability transition, separate translation status, and a preliminary AKN crosswalk. Twelve falsifiers proposed; no implementation or schema-conformance claim.
