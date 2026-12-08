@@ -1,0 +1,30 @@
+name: Isolated released package and scoped source research R005
+on:
+  push:
+    branches: [research/released-and-scoped-r005-isolated]
+permissions: {}
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Download public research inputs and test released wheels
+        shell: bash
+        run: |
+          set -euo pipefail
+          work="$(mktemp -d)"
+          cd "$work"
+          for f in specimen.xml check.py records.json scoped.py; do
+            curl --fail --silent --show-error --location --max-time 40 "https://raw.githubusercontent.com/Footloose9/pro-se-legal-assistant/${GITHUB_SHA}/research-r005/$f" -o "$f"
+          done
+          python3 scoped.py
+          python3 -m venv venv
+          source venv/bin/activate
+          mkdir wheels
+          python -m pip download --disable-pip-version-check --only-binary=:all: --dest wheels 'cobalt==9.0.1' 'bluebell-akn==5.0.0' 'lxml==5.4.0' 'iso8601==2.1.0'
+          sha256sum wheels/*
+          echo '8339d0edcc470381ce0fc62daa8bd419f7cc731ffd83fcf57a7c6cf0b526e640  wheels/cobalt-9.0.1-py3-none-any.whl' | sha256sum -c -
+          echo 'cc98ff975410f3b2fcbc2165ec7451424280b67e27447233c8ae5fe0173c30dd  wheels/bluebell_akn-5.0.0-py3-none-any.whl' | sha256sum -c -
+          python -m pip install --no-index --find-links wheels 'cobalt==9.0.1' 'bluebell-akn==5.0.0' 'lxml==5.4.0' 'iso8601==2.1.0'
+          python -c 'import pathlib,cobalt,bluebell; print("WHEEL_RESOURCES", (pathlib.Path(cobalt.__file__).parent/"xsd"/"akomantoso30.xsd").is_file(), (pathlib.Path(bluebell.__file__).parent/"akn_text.xsl").is_file())'
+          python check.py

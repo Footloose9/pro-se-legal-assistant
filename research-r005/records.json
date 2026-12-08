@@ -1,0 +1,61 @@
+{
+  "description": "Manually reviewed source-derived research observations, not raw text or a comprehensive legal model",
+  "observed": "2026-12-08",
+  "records": [
+    {
+      "id": "NH25974",
+      "jurisdiction": "NH",
+      "scope": "motor-vehicle",
+      "term": "person",
+      "url": "https://gc.nh.gov/rsa/html/XXI/259/259-74.htm",
+      "relation": "incorporates",
+      "target": "NH219"
+    },
+    {
+      "id": "NH219",
+      "jurisdiction": "NH",
+      "scope": "general-construction",
+      "term": "person",
+      "url": "https://gc.nh.gov/rsa/html/I/21/21-9.htm",
+      "modality": "permissive",
+      "qualifier": "NH211"
+    },
+    {
+      "id": "NH211",
+      "jurisdiction": "NH",
+      "url": "https://gc.nh.gov/rsa/html/I/21/21-1.htm",
+      "exceptions": [
+        "manifest-legislative-intent",
+        "statutory-context"
+      ]
+    },
+    {
+      "id": "FR1145-2016",
+      "jurisdiction": "FR",
+      "work": "FR1145",
+      "from": "2016-10-01",
+      "until": "2018-10-01",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032041070/2018-05-06",
+      "condition": "purpose-and-ancillary-acts-subject-to-applicable-rules"
+    },
+    {
+      "id": "FR1145-2018",
+      "jurisdiction": "FR",
+      "work": "FR1145",
+      "from": "2018-10-01",
+      "observed_through": "2026-10-19",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036829833/2026-10-19",
+      "condition": "rules-applicable-to-each-legal-person",
+      "transition": "FR2018-287-16"
+    },
+    {
+      "id": "FR2018-287-16",
+      "jurisdiction": "FR",
+      "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000036828142/2018-10-01",
+      "published": "2018-04-21",
+      "commencement": "2018-10-01",
+      "event_type": "juridical-act-concluded-or-established",
+      "target": "FR1145-2018"
+    }
+  ]
+}

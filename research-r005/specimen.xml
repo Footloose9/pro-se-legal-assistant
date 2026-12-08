@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:r="urn:example:open-legal-research">
+  <act name="act">
+    <meta>
+      <identification source="#editor">
+        <FRBRWork><FRBRthis value="/akn/xx/act/2020/1/main"/><FRBRuri value="/akn/xx/act/2020/1"/><FRBRdate date="2020-01-01" name="enactment"/><FRBRauthor href="#editor"/><FRBRcountry value="xx"/><FRBRnumber value="1"/></FRBRWork>
+        <FRBRExpression><FRBRthis value="/akn/xx/act/2020/1/eng@2025-01-01/main"/><FRBRuri value="/akn/xx/act/2020/1/eng@2025-01-01"/><FRBRdate date="2025-01-01" name="version"/><FRBRauthor href="#editor"/><FRBRlanguage language="eng"/></FRBRExpression>
+        <FRBRManifestation><FRBRthis value="/akn/xx/act/2020/1/eng@2025-01-01/main.xml"/><FRBRuri value="/akn/xx/act/2020/1/eng@2025-01-01.xml"/><FRBRdate date="2026-12-08" name="generation"/><FRBRauthor href="#editor"/></FRBRManifestation>
+      </identification>
+      <analysis source="#editor"><definitions source="#editor"><definition eId="d1"><definitionHead href="#term1"/><definitionBody href="#body1"/><scope><r:restriction applies-to="rule-1" excludes="emergency-service"/></scope></definition></definitions></analysis>
+      <references source="#editor"><TLCOrganization eId="editor" href="urn:example:orchard:editor" showAs="Fictional Orchard editor"/></references>
+    </meta>
+    <body><section eId="sec_1"><num>1.</num><heading>Fictional definition</heading><content><p eId="p1"><def eId="term1">vehicle</def> means <defBody eId="body1">a bicycle or cart</defBody>, except in emergency service.</p><p eId="p2">A permit may be issued under <ref eId="r1" href="#p1">paragraph 1</ref>.</p></content></section></body>
+  </act>
+</akomaNtoso>
