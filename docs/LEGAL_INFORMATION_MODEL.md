@@ -95,3 +95,7 @@ Pin official AKN 3.1 schema and representative permitted source material; compar
 ### Selective derived dataset retrieval
 
 [R008](SELECTIVE_RETRIEVAL_R008.md) resolves the actual latest/train configuration, distinguishes split size (11.9 GB stored, 39.4 GB estimated memory) from repository-level size, and verifies one actual row's serialized links and 1024-dimensional finite vector. A corrected historical identifier filter returned partial=true and zero rows; absence is not established. No source alignment, retrieval benchmark or corpus import.
+
+### Bounded comparative retrieval baseline
+
+[R009](RETRIEVAL_BASELINE_R009.md) records executed four-method retrieval over 20 source-derived records and 23 same-increment questions. Context filtering improves first-result selection but needs reference traversal for complete evidence. Perfect expanded result is conditional on manually supplied context and edges, not an independent accuracy result. Adverse metadata and separate reproduction evidence tracked; no dense-vector or native model benchmark.
