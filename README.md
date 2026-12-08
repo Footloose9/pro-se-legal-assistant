@@ -7,7 +7,7 @@
 
 Pro Se Legal Assistant is a proposed **free, open-source, privacy-conscious legal research and document-preparation tool** for people who represent themselves in legal proceedings. The objective is to make legal materials more accessible and help users prepare work that they can inspect, verify, revise, and submit themselves.
 
-The project begins with a U.S. legal research focus, with **New Hampshire state courts and the U.S. District Court for the District of New Hampshire** proposed as an initial jurisdictional pilot. Other jurisdictions would require their own source, rule, and procedural validation.
+The intended architecture is globally extensible, with **New Hampshire state courts and the U.S. District Court for the District of New Hampshire** proposed as the initial pilot. Each jurisdiction requires its own source, authority, language, temporal and procedural validation. No jurisdiction is yet supported by a released application.
 
 ## What we aim to develop
 
@@ -42,6 +42,11 @@ These are **research goals**, not demonstrated capabilities.
 | Open-source code license | **Not selected yet** |
 
 The repository is public, but **publication alone does not constitute an open-source license**. A separately reviewed license and independently releasable code are planned. See [licensing and contribution policy](docs/LICENSING_AND_CONTRIBUTIONS.md).
+
+## Public website
+
+- [Website source](docs/index.html) · [Publishing and maintenance](docs/SITE_PUBLISHING.md)
+- Intended GitHub Pages URL: https://footloose9.github.io/pro-se-legal-assistant/ (publication must be independently verified; source commits alone do not establish deployment).
 
 ## Read the project plan
 
