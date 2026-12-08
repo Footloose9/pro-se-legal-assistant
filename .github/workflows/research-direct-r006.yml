@@ -1,0 +1,21 @@
+name: Direct statutory source observations R006
+on:
+  push:
+    branches: [research/direct-source-r006-isolated]
+permissions: {}
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - name: Retrieve bounded public research harness and execute
+        shell: bash
+        run: |
+          set -euo pipefail
+          work="$(mktemp -d)"
+          cd "$work"
+          curl --fail --silent --show-error --location --max-time 30 "https://raw.githubusercontent.com/Footloose9/pro-se-legal-assistant/${GITHUB_SHA}/research-r006/observe.py" -o observe.py
+          python3 -m venv venv
+          source venv/bin/activate
+          python -m pip install --disable-pip-version-check --only-binary=:all: 'lxml==5.4.0'
+          python observe.py
