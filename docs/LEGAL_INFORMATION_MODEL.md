@@ -63,3 +63,7 @@ Proposed release gate: on an independently reviewed fixed corpus, zero false VER
 ## Required next evidence
 
 Pin official AKN 3.1 schema and representative permitted source material; compare Cobalt and Bluebell output against structure, source text and identifiers. Confirm license grants and dependencies first. Do not publish executable application code before owner license decision. Independently qualify NH/federal primary-source access and at least one contrasting jurisdiction without expanding supported-feature claims.
+
+## Initial real-source research workload
+
+[Scoped legal definitions: person](SCOPED_LEGAL_DEFINITIONS_R001.md) records seven source observations, including a statutory incorporation by reference, scope and modality differences, and two Canadian language expressions. Ten proposed falsifiers remain unexecuted. Use them to challenge the model without claiming implemented verification.
