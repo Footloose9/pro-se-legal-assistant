@@ -1,0 +1,65 @@
+# Jurisdiction-adaptive legal information: proposed minimum model
+
+**Status:** research specification, not implementation. 2026-12-08. Tracks [issue #5](https://github.com/Footloose9/pro-se-legal-assistant/issues/5), source qualification #2 and evaluation #3. See [source inventory](RESEARCH_AND_PRIOR_ART.md).
+
+## Architectural decision proposal
+
+Adopt existing document interchange (AKN), identity conventions (FRBR/URN:LEX, ELI/ECLI where assigned), and optional formal rule annotations (LegalRuleML). Do not build another universal markup format or assume all systems recognize a uniform ranking of authorities. A small relational implementation with indexed relationships is an initial hypothesis; no graph database or LLM required. Preserve source-native bytes where permitted and derived indexes separately. AKN 3.1 mapping remains to be validated against the actual normative schema.
+
+| Entity | Minimum fields and relations |
+| --- | --- |
+| Jurisdiction | Local stable ID, official names/languages, geographic/personal/subject-matter scope; source-backed relationships with other jurisdictions. |
+| Institution | ID, jurisdiction(s), functions, competence, valid intervals, authority evidence; distinguish issuing authority from publisher and tribunal. |
+| Work | ID, document kind, issuer, original identity, source aliases with scheme/issuer/level; links to expressions and related works. |
+| Expression | Work, language, version, authoritative/translation/editorial status, applicable intervals with evidence; partial amendments may apply at provision level. |
+| Manifestation / item observation | Expression, publisher, source locator, media type, original bytes or permitted reference, digest, retrieval timestamp, rights record, authenticity observation. A digest identifies observed bytes, not legal validity. |
+| Provision | Expression, parent, source-native anchor, ordered path, exact text and pinpoint, link to prior/revised provision where supported. Preserve renumbering and uncertain correspondences. |
+| Definition | Term and language, exact defining provision, type (express, judicial interpretation, ordinary meaning, term of art or contested), scope expression, inclusions/exclusions, context, valid interval and supporting source. |
+| Authority relation | Subject, predicate, object, jurisdiction and scope, evidence, interval, status; examples: delegates, implements, amends, repeals, interprets, distinguishes, overrules, conflicts. A citation alone does not assert binding status. |
+| Citation / interpretation | Original reference, candidates, resolution evidence, exact pinpoint; separate attributed interpretive claim, supporting and opposing authority, reviewer and uncertainty. |
+| Evidence / verification observation | Claim ID, check kind, method, source and version, result, limitations, observed date, reviewer/tool identity; append superseding observation without destroying prior evidence. |
+| Rights record | Source-specific permission, access method, license/terms version, attribution, storage/display/redistribution constraints and decision evidence. Unknown defaults to no corpus import. |
+
+Use an internal ID namespace distinct from official IDs. Keep aliases many-to-many and allow unresolved ambiguity. Relationships have evidence and scope; they are not universal truth assertions.
+
+## Temporal and authority safeguards
+
+Separate enactment, publication, commencement, amendment, repeal, legal applicability (including retroactivity and transitional rules), publication of a consolidation and retrieval/observation. Store date precision and unknown boundaries explicitly. An effective date alone cannot select a provision for a particular event. Overlapping intervals can be legitimate; distinguish conflicting observations from concurrent applicable authorities. A lack of a later authority record is not proof of currentness.
+
+A definition query takes term, language, subject, provision or scope, jurisdiction, relevant event date and observation cutoff where known. Return the applicable candidate(s), precise source, exclusions and unresolved context. Never silently collapse multiple meanings into one. If the source is not available, return UNKNOWN or SOURCE_UNAVAILABLE rather than a fabricated definition.
+
+## First capability: independent citation, quotation and definition verification
+
+1. Local parser extracts reference and offsets; no validity claim.
+2. Resolver identifies candidate work/expression; disclose ambiguity and database coverage.
+3. Fetch permitted primary manifestation and record source metadata/digest; distinguish publisher authenticity from byte integrity.
+4. Compare exact passage with source; preserve original and document any whitespace/OCR normalization. A paraphrase cannot pass an exact quote check.
+5. Assess jurisdiction/date and scope from evidence. Current treatment, interpretation, and applicability remain separate and may be unknown.
+6. Export a reviewable research note containing sources, versions, assertions, limitations and status of each independent check.
+
+Suggested minimal storage experiment: SQLite with full-text search and immutable source observations, not a mandatory vector database. Optional model may suggest queries and interpret passages; cannot mark a source verified or change records without the defined evidence. Keep user records local by default.
+
+## Proposed REBUT research workflow
+
+Rule: source and text; Evidence: facts and provenance; Burden/Boundary: elements and procedural limits; Undermining: contrary authority and opposing arguments; Test: application, falsifiers and unresolved evidence. Compare with [LegalRuleML](https://docs.oasis-open.org/legalruleml/legalruleml-core-spec/v1.0/legalruleml-core-spec-v1.0.html) for representation of competing interpretations and defeasible norms; no assertion that REBUT has been implemented or validated. Keep formal validity, source authentication, citation/quotation verification, legal interpretation, factual sufficiency, persuasion and tribunal outcome distinct.
+
+## Proposed falsifiable evaluation cases (not executed)
+
+| Case | Expected result |
+| --- | --- |
+| Invented citation vs. well-formed unresolved citation | PARSED if applicable; UNRESOLVED, never verified or categorically nonexistent without evidence |
+| Ambiguous citation matching two decisions | AMBIGUOUS; preserve both candidates |
+| Exact text vs. altered quote | QUOTE_MATCH vs QUOTE_MISMATCH; neither establishes a holding |
+| Same term in Orchard/Harbor and old/new versions | Return correct scoped definition; no universal default |
+| Same jurisdiction/date but conflicting scoped records | Return both or CONFLICT; no forced choice |
+| Amendment effective after relevant event; retroactive exception | Select on applicability evidence, not retrieval date; unknown if evidence missing |
+| Unofficial translation contradicts official language | Preserve both, label translation and flag conflict; no silent substitution |
+| Court hierarchy and procedural venue mismatch | Flag mismatch or unknown from source-backed jurisdiction rules |
+| Missing later treatment or provider throttled | CURRENT_STATUS_UNKNOWN or SOURCE_UNAVAILABLE; never claim exhaustive search |
+| Corrupt OCR or instructions embedded in source | Label extraction limits; text cannot authorize actions |
+
+Proposed release gate: on an independently reviewed fixed corpus, zero false VERIFIED results in negative fixtures; report denominator, all errors and uncertainty/abstention, precision/recall per task, source coverage and resource usage. This is a finite test target, not proof of legal correctness. Record time, memory, disk, provider costs and review effort; run on ordinary laptop before optional acceleration.
+
+## Required next evidence
+
+Pin official AKN 3.1 schema and representative permitted source material; compare Cobalt and Bluebell output against structure, source text and identifiers. Confirm license grants and dependencies first. Do not publish executable application code before owner license decision. Independently qualify NH/federal primary-source access and at least one contrasting jurisdiction without expanding supported-feature claims.
