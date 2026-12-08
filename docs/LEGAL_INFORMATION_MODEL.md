@@ -99,3 +99,7 @@ Pin official AKN 3.1 schema and representative permitted source material; compar
 ### Bounded comparative retrieval baseline
 
 [R009](RETRIEVAL_BASELINE_R009.md) records executed four-method retrieval over 20 source-derived records and 23 same-increment questions. Context filtering improves first-result selection but needs reference traversal for complete evidence. Perfect expanded result is conditional on manually supplied context and edges, not an independent accuracy result. Adverse metadata and separate reproduction evidence tracked; no dense-vector or native model benchmark.
+
+### Retrieval integrity and common-mode evidence failure
+
+[R010](RETRIEVAL_INTEGRITY_R010.md) reproduces all 23 fixed expected sets and detects 14 authored corruptions with explicit unresolved reasons. Strict cue corroboration avoids one unsupported-context selection but is not general comprehension. A deliberately corrupted record and matching observation crosswalk still yield a wrong dependency, demonstrating that derivative agreement is not independent source fidelity. No native or held-out benchmark claim.
