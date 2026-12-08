@@ -1,0 +1,24 @@
+name: Independent retrieval baseline reproduction R009
+on:
+  push:
+    branches: [research/retrieval-baseline-r009-isolated]
+permissions: {}
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - name: Reproduce fixed public research result and exercise adverse metadata
+        shell: bash
+        run: |
+          set -euo pipefail
+          work="$(mktemp -d)"
+          cd "$work"
+          for f in records-and-queries.json retrieve.cjs observed-results.json adverse.cjs; do
+            curl --fail --silent --show-error --location --max-time 30 "https://raw.githubusercontent.com/Footloose9/pro-se-legal-assistant/${GITHUB_SHA}/research-r009/$f" -o "$f"
+          done
+          node --version
+          node retrieve.cjs > reproduced.json
+          cmp observed-results.json reproduced.json
+          echo BASELINE_EXACT_MATCH
+          node adverse.cjs | grep '^ADVERSE '
