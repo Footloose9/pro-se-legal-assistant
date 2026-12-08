@@ -25,3 +25,11 @@ jobs:
           curl --fail --silent --show-error --location --max-time 40 'https://github.com/laws-africa/cobalt/archive/cfae024569f5276d5b2c90bda405d8682efc6dde.tar.gz' | tar -xz --strip-components=1 -C cobalt-source
           curl --fail --silent --show-error --location --max-time 40 'https://github.com/laws-africa/bluebell/archive/e46417fdee2bbfa6d1967e870033215bb9c6c42f.tar.gz' | tar -xz --strip-components=1 -C bluebell-source
           PYTHONPATH="$work/cobalt-source:$work/bluebell-source" python check.py
+          echo '=== RELEASED PYPI WHEEL CONTROL ==='
+          python3 -m venv release-venv
+          if release-venv/bin/python -m pip install --disable-pip-version-check --only-binary=:all: 'lxml==5.4.0' 'iso8601==2.1.0' 'cobalt==9.0.2' 'bluebell-akn==5.1.0'; then
+            release-venv/bin/python -c 'import pathlib,cobalt,bluebell; print("WHEEL_RESOURCES", (pathlib.Path(cobalt.__file__).parent/"xsd"/"akomantoso30.xsd").is_file(), (pathlib.Path(bluebell.__file__).parent/"akn_text.xsl").is_file())'
+            release-venv/bin/python check.py
+          else
+            echo 'RELEASED_WHEEL_CONTROL_UNAVAILABLE'
+          fi

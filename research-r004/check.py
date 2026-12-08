@@ -70,5 +70,10 @@ try:
     out=parser.parse_to_xml(txt,"act")
     if isinstance(out,(bytes,str)): out=E.fromstring(out.encode() if isinstance(out,str) else out,P)
     emit("BLUEBELL_ROUNDTRIP",same_fields=fields(root)==fields(out),fields_after=fields(out),official_valid=s.validate(out))
+    def body_text(x):
+        return ["".join(q.itertext()).strip() for q in x.xpath("//a:body//a:p",namespaces=N)]
+    ids=set(out.xpath("//@eId"))
+    refs=out.xpath("//a:ref/@href",namespaces=N)
+    emit("BLUEBELL_DETAIL",text_before=body_text(root),text_after=body_text(out),text_equal=body_text(root)==body_text(out),ids=sorted(ids),unresolved=[q for q in refs if q.startswith("#") and q[1:] not in ids],def_bodies=len(out.xpath("//a:defBody",namespaces=N)),definitions=len(out.xpath("//a:definitions",namespaces=N)))
 except Exception as e:emit("BLUEBELL_ROUNDTRIP_ERROR",error=repr(e))
 emit("COMPLETE",positive_official=positive)
