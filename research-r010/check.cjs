@@ -10,12 +10,13 @@ function evaluate(d,w){
  const validDate=s=>typeof s==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&!isNaN(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
  const inRange=(x,t)=>x.from&&t>=x.from&&(!x.until||t<x.until)&&(!x.through||t<=x.through);
  const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
- function select(q,records){
+ function select(q,records,obs=w,strict=false){
  const all=records.map(x=>x.id),ids=new Map(records.map(x=>[x.id,x])),c=cues(q);
  const hold=(reason,detail={},candidates=[])=>({state:"UNRESOLVED",reason,detail,candidates,selected:[]});
  if(new Set(all).size!==all.length)return hold("DUPLICATE_ID");
  if(!q.jurisdiction||!q.scope||!q.term)return hold("CONTEXT_REQUIRED",{cues:c});
  for(const k of ["jurisdiction","scope"]){if(c[k].length>1)return hold("AMBIGUOUS_CUES",{field:k,cues:c[k]});if(c[k].length===1&&c[k][0]!==q[k])return hold("CONTEXT_CONFLICT",{field:k,cue:c[k][0],supplied:q[k]});}
+ if(strict&&(!c.jurisdiction.length||!c.scope.length))return hold("CONTEXT_NOT_CORROBORATED",{cues:c});
  if(c.dates.length>1)return hold("AMBIGUOUS_DATES",{dates:c.dates});
  if(c.dates.length===1&&q.date&&c.dates[0]!==q.date)return hold("DATE_CONFLICT",{cue:c.dates[0],supplied:q.date});
  if(c.event&&q.event&&c.event!==q.event)return hold("EVENT_CONFLICT",{cue:c.event,supplied:q.event});
@@ -28,7 +29,7 @@ function evaluate(d,w){
  for(const x of pool)if(!validDate(x.from)||(x.until&&(!validDate(x.until)||x.until<=x.from))||(x.through&&(!validDate(x.through)||x.through<x.from)))return hold("INVALID_INTERVAL",{id:x.id});
  const eligible=pool.filter(x=>inRange(x,q.date));
  if(eligible.length>1)return hold("OVERLAPPING_INTERVALS",{},eligible.map(x=>x.id));
- for(const x of pool){const v=w.records[x.id];if(!v||["from","until","through"].some(k=>!same(x[k],v[k])))return hold("VERSION_EVIDENCE_MISMATCH",{id:x.id});}
+ for(const x of pool){const v=obs.records[x.id];if(!v||["from","until","through"].some(k=>!same(x[k],v[k])))return hold("VERSION_EVIDENCE_MISMATCH",{id:x.id});}
  pool=eligible;
  }
  if(!pool.length)return hold("OUTSIDE_OBSERVED_COVERAGE");
@@ -38,7 +39,7 @@ function evaluate(d,w){
  if(visiting.has(id)){error={reason:"REFERENCE_CYCLE",detail:{id}};return;}
  if(seen.has(id)||error)return;
  const x=ids.get(id);if(!x){error={reason:"MISSING_DEPENDENCY",detail:{id}};return;}
- const v=w.records[id];
+ const v=obs.records[id];
  if(v){
  for(const k of ["citation","jurisdiction","scope","term","links"]){if(!same(x[k],v[k])){error={reason:k==="links"?"EDGE_EVIDENCE_MISMATCH":"IDENTITY_EVIDENCE_MISMATCH",detail:{id,field:k}};return;}}
  }else if(x.links.length){error={reason:"UNQUALIFIED_EDGE",detail:{id}};return;}
@@ -49,7 +50,7 @@ function evaluate(d,w){
  visit(pool[0].id);
  if(error)return hold(error.reason,error.detail,out);
  if(out.length>3)return hold("BUDGET_INSUFFICIENT",{required:out.length},out.slice(0,3));
- return {state:"RESEARCH_CANDIDATE",reason:"BOUNDED_SELECTION_NOT_LEGAL_VERDICT",selected:out,candidates:out,detail:{witnessMatched:out.filter(x=>w.records[x]),contextCueCoverage:{jurisdiction:c.jurisdiction,scope:c.scope}}};
+ return {state:"RESEARCH_CANDIDATE",reason:"BOUNDED_SELECTION_NOT_LEGAL_VERDICT",selected:out,candidates:out,detail:{witnessMatched:out.filter(x=>obs.records[x]),contextCueCoverage:{jurisdiction:c.jurisdiction,scope:c.scope}}};
  }
  const baseline=d.questions.map(q=>({id:q.id,...select(q,d.records),expected:q.expected,match:same(select(q,d.records).selected,q.expected)}));
  const clone=x=>JSON.parse(JSON.stringify(x));
@@ -74,8 +75,9 @@ function evaluate(d,w){
  const blindSpot={label:"wrong supplied scope without explicit text cues",originalExpected:b.expected,...select(b,blind.records)};
  // Witness alteration demonstrates common-mode error rather than true independent proof.
  const both=clone(d),ww=clone(w);both.records.find(x=>x.id==="NH-MOTOR").links=["NH-FOUNDATION"];ww.records["NH-MOTOR"].links=["NH-FOUNDATION"];
- const commonMode={label:"record and observation crosswalk both corrupted",originalExpected:both.questions.find(q=>q.id==="Q03").expected,...(()=>{const v=ww.records["NH-MOTOR"]; // select closes over w; replace in a new evaluation not needed for first blind spot
- return {status:"NOT_EXECUTED_COMMON_MODE",note:"Not independent trust; matching corrupted crosswalk cannot establish source truth."};})()};
- return {summary:{baselineMatched:baseline.filter(x=>x.match).length,baselineTotal:baseline.length,positiveSelected:baseline.filter(x=>x.expected.length&&x.match).length,unresolvedMatched:baseline.filter(x=>!x.expected.length&&x.match).length,adverseMatched:adverse.filter(x=>x.pass).length,adverseTotal:adverse.length},baseline,adverse,blindSpot,commonMode};
+ const commonMode={label:"record and observation crosswalk both corrupted",originalExpected:both.questions.find(q=>q.id==="Q03").expected,...select(both.questions.find(q=>q.id==="Q03"),both.records,ww)};
+ const strictBlindSpot=select(b,blind.records,w,true);
+ const strictBaseline=d.questions.map(q=>({id:q.id,...select(q,d.records,w,true),expected:q.expected,match:same(select(q,d.records,w,true).selected,q.expected)}));
+ return {summary:{baselineMatched:baseline.filter(x=>x.match).length,baselineTotal:baseline.length,positiveSelected:baseline.filter(x=>x.expected.length&&x.match).length,unresolvedMatched:baseline.filter(x=>!x.expected.length&&x.match).length,adverseMatched:adverse.filter(x=>x.pass).length,adverseTotal:adverse.length},baseline,adverse,blindSpot,commonMode,strictBlindSpot,strictBaseline};
 }
 const data=JSON.parse(fs.readFileSync(__dirname+'/records-and-queries.json','utf8')); const witness=JSON.parse(fs.readFileSync(__dirname+'/observation-crosswalk.json','utf8')); console.log(JSON.stringify(evaluate(data,witness),null,2));

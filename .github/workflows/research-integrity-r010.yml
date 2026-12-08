@@ -1,0 +1,22 @@
+name: Retrieval integrity controls R010
+on:
+  push:
+    branches: [research/retrieval-integrity-r010-isolated]
+permissions: {}
+jobs:
+  observe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - name: Execute public research-only controls
+        shell: bash
+        run: |
+          set -euo pipefail
+          work="$(mktemp -d)"
+          cd "$work"
+          for f in records-and-queries.json observation-crosswalk.json check.cjs observed-results.json; do
+            curl --fail --silent --show-error --location --max-time 30 "https://raw.githubusercontent.com/Footloose9/pro-se-legal-assistant/${GITHUB_SHA}/research-r010/$f" -o "$f"
+          done
+          node --version
+          node check.cjs > extended-results.json
+          node -e 'const a=require("./observed-results.json"),b=require("./extended-results.json"); for(const k of ["summary","baseline","adverse","blindSpot"])if(JSON.stringify(a[k])!==JSON.stringify(b[k]))throw Error("Reproduction mismatch "+k);console.log("BASELINE_REPRODUCED",JSON.stringify(b.summary));console.log("BLIND",JSON.stringify(b.blindSpot));console.log("STRICT_BLIND",JSON.stringify(b.strictBlindSpot));console.log("COMMON_MODE",JSON.stringify(b.commonMode));console.log("STRICT_BASELINE",JSON.stringify({matched:b.strictBaseline.filter(x=>x.match).length,total:b.strictBaseline.length,exceptions:b.strictBaseline.filter(x=>!x.match)}));'
