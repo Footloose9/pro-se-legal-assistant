@@ -1,0 +1,799 @@
+{
+  "summary": {
+    "baselineMatched": 23,
+    "baselineTotal": 23,
+    "positiveSelected": 17,
+    "unresolvedMatched": 6,
+    "adverseMatched": 14,
+    "adverseTotal": 14
+  },
+  "baseline": [
+    {
+      "id": "Q01",
+      "state": "RESEARCH_CANDIDATE",
+      "reason": "BOUNDED_SELECTION_NOT_LEGAL_VERDICT",
+      "selected": [
+        "NH-CRIMINAL"
+      ],
+      "candidates": [
+        "NH-CRIMINAL"
+      ],
+      "detail": {
+        "witnessMatched": [],
+        "contextCueCoverage": {
+          "jurisdiction": [
+            "NH"
+          ],
+          "scope": [
+            "criminal"
+          ]
+        }
+      },
+      "expected": [
+        "NH-CRIMINAL"
+      ],
+      "match": true
+    },
+    {
+      "id": "Q02",
+      "state": "RESEARCH_CANDIDATE",
+      "reason": "BOUNDED_SELECTION_NOT_LEGAL_VERDICT",
+      "selected": [
+        "NH-FOUNDATION"
+      ],
+      "candidates": [
+        "NH-FOUNDATION"
+      ],
+      "detail": {
+        "witnessMatched": [],
+        "contextCueCoverage": {
+          "jurisdiction": [
+            "NH"
+          ],
+          "scope": [
+            "foundation"
+          ]
+        }
+      },
+      "expected": [
+        "NH-FOUNDATION"
+      ],
+      "match": true
+    },
+    {
+      "id": "Q03",
+      "state": "RESEARCH_CANDIDATE",
+      "reason": "BOUNDED_SELECTION_NOT_LEGAL_VERDICT",
+      "selected": [
+        "NH-MOTOR",
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "candidates": [
+        "NH-MOTOR",
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "detail": {
+        "witnessMatched": [
+          "NH-MOTOR",
+          "NH-GENERAL",
+          "NH-CONTEXT"
+        ],
+        "contextCueCoverage": {
+          "jurisdiction": [
+            "NH"
+          ],
+          "scope": [
+            "motor"
+          ]
+        }
+      },
+      "expected": [
+        "NH-MOTOR",
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "match": true
+    },
+    {
+      "id": "Q04",
+      "state": "RESEARCH_CANDIDATE",
+      "reason": "BOUNDED_SELECTION_NOT_LEGAL_VERDICT",
+      "selected": [
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "candidates": [
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "detail": {
+        "witnessMatched": [
+          "NH-GENERAL",
+          "NH-CONTEXT"
+        ],
+        "contextCueCoverage": {
+          "jurisdiction": [
+            "NH"
+          ],
+          "scope": [
+            "general"
+          ]
+        }
+      },
+      "expected": [
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "match": true
+    },
+    {
+      "id": "Q05",
+      "state": "RESEARCH_CANDIDATE",
+      "reason": "BOUNDED_SELECTION_NOT_LEGAL_VERDICT",
+      "selected": [
+        "US-GENERAL"
+      ],
+      "candidates": [
+        "US-GENERAL"
+      ],
+      "detail": {
+        "witnessMatched": [],
+        "contextCueCoverage": {
+          "jurisdiction": [
+            "US"
+          ],
+          "scope": [
+            "general"
+          ]
+        }
+      },
+      "expected": [
+        "US-GENERAL"
+      ],
+      "match": true
+    },
+    {
+      "id": "Q06",
+      "state": "RESEARCH_CANDIDATE",
+      "reason": "BOUNDED_SELECTION_NOT_LEGAL_VERDICT",
+      "selected": [
+        "UK-GENERAL"
+      ],
+      "candidates": [
+        "UK-GENERAL"
+      ],
+      "detail": {
+        "witnessMatched": [],
+        "contextCueCoverage": {
+          "jurisdiction": [
+            "UK"
+          ],
+          "scope": [
+            "general"
+          ]
+        }
+      },
+      "expected": [
+        "UK-GENERAL"
+      ],
+      "match": true
+    },
+    {
+      "id": "Q07",
+      "state": "RESEARCH_CANDIDATE",
+      "reason": "BOUNDED_SELECTION_NOT_LEGAL_VERDICT",
+      "selected": [
+        "CA-GENERAL"
+      ],
+      "candidates": [
+        "CA-GENERAL"
+      ],
+      "detail": {
+        "witnessMatched": [],
+        "contextCueCoverage": {
+          "jurisdiction": [
+            "CA"
+          ],
+          "scope": [
+            "general"
+          ]
+        }
+      },
+      "expected": [
+        "CA-GENERAL"
+      ],
+      "match": true
+    },
+    {
+      "id": "Q08",
+      "state": "RESEARCH_CANDIDATE",
+      "reason": "BOUNDED_SELECTION_NOT_LEGAL_VERDICT",
+      "selected": [
+        "DE-PERSON"
+      ],
+      "candidates": [
+        "DE-PERSON"
+      ],
+      "detail": {
+        "witnessMatched": [],
+        "contextCueCoverage": {
+          "jurisdiction": [
+            "DE"
+          ],
+          "scope": [
+            "rights"
+          ]
+        }
+      },
+      "expected": [
+        "DE-PERSON"
+      ],
+      "match": true
+    },
+    {
+      "id": "Q09",
+      "state": "RESEARCH_CANDIDATE",
+      "reason": "BOUNDED_SELECTION_NOT_LEGAL_VERDICT",
+      "selected": [
+        "DE-CAPACITY"
+      ],
+      "candidates": [
+        "DE-CAPACITY"
+      ],
+      "detail": {
+        "witnessMatched": [],
+        "contextCueCoverage": {
+          "jurisdiction": [
+            "DE"
+          ],
+          "scope": [
+            "transaction"
+          ]
+        }
+      },
+      "expected": [
+        "DE-CAPACITY"
+      ],
+      "match": true
+    },
+    {
+      "id": "Q10",
+      "state": "RESEARCH_CANDIDATE",
+      "reason": "BOUNDED_SELECTION_NOT_LEGAL_VERDICT",
+      "selected": [
+        "DE-CONSENT"
+      ],
+      "candidates": [
+        "DE-CONSENT"
+      ],
+      "detail": {
+        "witnessMatched": [],
+        "contextCueCoverage": {
+          "jurisdiction": [
+            "DE"
+          ],
+          "scope": [
+            "consent"
+          ]
+        }
+      },
+      "expected": [
+        "DE-CONSENT"
+      ],
+      "match": true
+    },
+    {
+      "id": "Q11",
+      "state": "RESEARCH_CANDIDATE",
+      "reason": "BOUNDED_SELECTION_NOT_LEGAL_VERDICT",
+      "selected": [
+        "DE-APPROVAL"
+      ],
+      "candidates": [
+        "DE-APPROVAL"
+      ],
+      "detail": {
+        "witnessMatched": [],
+        "contextCueCoverage": {
+          "jurisdiction": [
+            "DE"
+          ],
+          "scope": [
+            "approval"
+          ]
+        }
+      },
+      "expected": [
+        "DE-APPROVAL"
+      ],
+      "match": true
+    },
+    {
+      "id": "Q12",
+      "state": "RESEARCH_CANDIDATE",
+      "reason": "BOUNDED_SELECTION_NOT_LEGAL_VERDICT",
+      "selected": [
+        "DE-PERFORMANCE"
+      ],
+      "candidates": [
+        "DE-PERFORMANCE"
+      ],
+      "detail": {
+        "witnessMatched": [],
+        "contextCueCoverage": {
+          "jurisdiction": [
+            "DE"
+          ],
+          "scope": [
+            "performance"
+          ]
+        }
+      },
+      "expected": [
+        "DE-PERFORMANCE"
+      ],
+      "match": true
+    },
+    {
+      "id": "Q13",
+      "state": "RESEARCH_CANDIDATE",
+      "reason": "BOUNDED_SELECTION_NOT_LEGAL_VERDICT",
+      "selected": [
+        "FR-CAPACITY-2016",
+        "FR-TRANSITION"
+      ],
+      "candidates": [
+        "FR-CAPACITY-2016",
+        "FR-TRANSITION"
+      ],
+      "detail": {
+        "witnessMatched": [
+          "FR-CAPACITY-2016",
+          "FR-TRANSITION"
+        ],
+        "contextCueCoverage": {
+          "jurisdiction": [
+            "FR"
+          ],
+          "scope": [
+            "contract"
+          ]
+        }
+      },
+      "expected": [
+        "FR-CAPACITY-2016",
+        "FR-TRANSITION"
+      ],
+      "match": true
+    },
+    {
+      "id": "Q14",
+      "state": "RESEARCH_CANDIDATE",
+      "reason": "BOUNDED_SELECTION_NOT_LEGAL_VERDICT",
+      "selected": [
+        "FR-CAPACITY-2018",
+        "FR-TRANSITION"
+      ],
+      "candidates": [
+        "FR-CAPACITY-2018",
+        "FR-TRANSITION"
+      ],
+      "detail": {
+        "witnessMatched": [
+          "FR-CAPACITY-2018",
+          "FR-TRANSITION"
+        ],
+        "contextCueCoverage": {
+          "jurisdiction": [
+            "FR"
+          ],
+          "scope": [
+            "contract"
+          ]
+        }
+      },
+      "expected": [
+        "FR-CAPACITY-2018",
+        "FR-TRANSITION"
+      ],
+      "match": true
+    },
+    {
+      "id": "Q15",
+      "state": "RESEARCH_CANDIDATE",
+      "reason": "BOUNDED_SELECTION_NOT_LEGAL_VERDICT",
+      "selected": [
+        "QC-AUTHORITY"
+      ],
+      "candidates": [
+        "QC-AUTHORITY"
+      ],
+      "detail": {
+        "witnessMatched": [],
+        "contextCueCoverage": {
+          "jurisdiction": [
+            "QC"
+          ],
+          "scope": [
+            "authority"
+          ]
+        }
+      },
+      "expected": [
+        "QC-AUTHORITY"
+      ],
+      "match": true
+    },
+    {
+      "id": "Q16",
+      "state": "UNRESOLVED",
+      "reason": "CONTEXT_REQUIRED",
+      "detail": {
+        "cues": {
+          "jurisdiction": [],
+          "scope": [],
+          "dates": [],
+          "event": null
+        }
+      },
+      "candidates": [],
+      "selected": [],
+      "expected": [],
+      "match": true
+    },
+    {
+      "id": "Q17",
+      "state": "UNRESOLVED",
+      "reason": "DATE_REQUIRED",
+      "detail": {},
+      "candidates": [
+        "FR-CAPACITY-2016",
+        "FR-CAPACITY-2018"
+      ],
+      "selected": [],
+      "expected": [],
+      "match": true
+    },
+    {
+      "id": "Q18",
+      "state": "UNRESOLVED",
+      "reason": "OUTSIDE_OBSERVED_COVERAGE",
+      "detail": {},
+      "candidates": [],
+      "selected": [],
+      "expected": [],
+      "match": true
+    },
+    {
+      "id": "Q19",
+      "state": "UNRESOLVED",
+      "reason": "EVENT_TYPE_UNSUPPORTED",
+      "detail": {},
+      "candidates": [
+        "FR-CAPACITY-2016",
+        "FR-CAPACITY-2018"
+      ],
+      "selected": [],
+      "expected": [],
+      "match": true
+    },
+    {
+      "id": "Q20",
+      "state": "UNRESOLVED",
+      "reason": "NO_CANDIDATE_IN_COLLECTION",
+      "detail": {},
+      "candidates": [],
+      "selected": [],
+      "expected": [],
+      "match": true
+    },
+    {
+      "id": "Q21",
+      "state": "UNRESOLVED",
+      "reason": "OUTSIDE_OBSERVED_COVERAGE",
+      "detail": {},
+      "candidates": [],
+      "selected": [],
+      "expected": [],
+      "match": true
+    },
+    {
+      "id": "Q22",
+      "state": "RESEARCH_CANDIDATE",
+      "reason": "BOUNDED_SELECTION_NOT_LEGAL_VERDICT",
+      "selected": [
+        "FR-CAPACITY-2016",
+        "FR-TRANSITION"
+      ],
+      "candidates": [
+        "FR-CAPACITY-2016",
+        "FR-TRANSITION"
+      ],
+      "detail": {
+        "witnessMatched": [
+          "FR-CAPACITY-2016",
+          "FR-TRANSITION"
+        ],
+        "contextCueCoverage": {
+          "jurisdiction": [
+            "FR"
+          ],
+          "scope": [
+            "contract"
+          ]
+        }
+      },
+      "expected": [
+        "FR-CAPACITY-2016",
+        "FR-TRANSITION"
+      ],
+      "match": true
+    },
+    {
+      "id": "Q23",
+      "state": "RESEARCH_CANDIDATE",
+      "reason": "BOUNDED_SELECTION_NOT_LEGAL_VERDICT",
+      "selected": [
+        "NH-MOTOR",
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "candidates": [
+        "NH-MOTOR",
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "detail": {
+        "witnessMatched": [
+          "NH-MOTOR",
+          "NH-GENERAL",
+          "NH-CONTEXT"
+        ],
+        "contextCueCoverage": {
+          "jurisdiction": [
+            "NH"
+          ],
+          "scope": [
+            "motor"
+          ]
+        }
+      },
+      "expected": [
+        "NH-MOTOR",
+        "NH-GENERAL",
+        "NH-CONTEXT"
+      ],
+      "match": true
+    }
+  ],
+  "adverse": [
+    {
+      "label": "incorrect scope",
+      "qid": "Q01",
+      "state": "UNRESOLVED",
+      "reason": "CONTEXT_CONFLICT",
+      "detail": {
+        "field": "scope",
+        "cue": "criminal",
+        "supplied": "foundation"
+      },
+      "candidates": [],
+      "selected": [],
+      "expectedReason": "CONTEXT_CONFLICT",
+      "pass": true
+    },
+    {
+      "label": "missing edge",
+      "qid": "Q03",
+      "state": "UNRESOLVED",
+      "reason": "EDGE_EVIDENCE_MISMATCH",
+      "detail": {
+        "id": "NH-MOTOR",
+        "field": "links"
+      },
+      "candidates": [],
+      "selected": [],
+      "expectedReason": "EDGE_EVIDENCE_MISMATCH",
+      "pass": true
+    },
+    {
+      "label": "wrong edge",
+      "qid": "Q03",
+      "state": "UNRESOLVED",
+      "reason": "EDGE_EVIDENCE_MISMATCH",
+      "detail": {
+        "id": "NH-MOTOR",
+        "field": "links"
+      },
+      "candidates": [],
+      "selected": [],
+      "expectedReason": "EDGE_EVIDENCE_MISMATCH",
+      "pass": true
+    },
+    {
+      "label": "overlap",
+      "qid": "Q13",
+      "state": "UNRESOLVED",
+      "reason": "OVERLAPPING_INTERVALS",
+      "detail": {},
+      "candidates": [
+        "FR-CAPACITY-2016",
+        "FR-CAPACITY-2018"
+      ],
+      "selected": [],
+      "expectedReason": "OVERLAPPING_INTERVALS",
+      "pass": true
+    },
+    {
+      "label": "incorrect jurisdiction",
+      "qid": "Q01",
+      "state": "UNRESOLVED",
+      "reason": "CONTEXT_CONFLICT",
+      "detail": {
+        "field": "jurisdiction",
+        "cue": "NH",
+        "supplied": "US"
+      },
+      "candidates": [],
+      "selected": [],
+      "expectedReason": "CONTEXT_CONFLICT",
+      "pass": true
+    },
+    {
+      "label": "missing target",
+      "qid": "Q03",
+      "state": "UNRESOLVED",
+      "reason": "MISSING_DEPENDENCY",
+      "detail": {
+        "id": "NH-GENERAL"
+      },
+      "candidates": [
+        "NH-MOTOR"
+      ],
+      "selected": [],
+      "expectedReason": "MISSING_DEPENDENCY",
+      "pass": true
+    },
+    {
+      "label": "changed date without overlap",
+      "qid": "Q13",
+      "state": "UNRESOLVED",
+      "reason": "VERSION_EVIDENCE_MISMATCH",
+      "detail": {
+        "id": "FR-CAPACITY-2016"
+      },
+      "candidates": [],
+      "selected": [],
+      "expectedReason": "VERSION_EVIDENCE_MISMATCH",
+      "pass": true
+    },
+    {
+      "label": "query and supplied date differ",
+      "qid": "Q13",
+      "state": "UNRESOLVED",
+      "reason": "DATE_CONFLICT",
+      "detail": {
+        "cue": "2018-09-30",
+        "supplied": "2018-10-01"
+      },
+      "candidates": [],
+      "selected": [],
+      "expectedReason": "DATE_CONFLICT",
+      "pass": true
+    },
+    {
+      "label": "invalid date",
+      "qid": "Q22",
+      "state": "UNRESOLVED",
+      "reason": "INVALID_DATE",
+      "detail": {},
+      "candidates": [],
+      "selected": [],
+      "expectedReason": "INVALID_DATE",
+      "pass": true
+    },
+    {
+      "label": "contradictory jurisdictions",
+      "qid": "Q01",
+      "state": "UNRESOLVED",
+      "reason": "AMBIGUOUS_CUES",
+      "detail": {
+        "field": "jurisdiction",
+        "cues": [
+          "NH",
+          "UK"
+        ]
+      },
+      "candidates": [],
+      "selected": [],
+      "expectedReason": "AMBIGUOUS_CUES",
+      "pass": true
+    },
+    {
+      "label": "duplicate identity",
+      "qid": "Q03",
+      "state": "UNRESOLVED",
+      "reason": "DUPLICATE_ID",
+      "detail": {},
+      "candidates": [],
+      "selected": [],
+      "expectedReason": "DUPLICATE_ID",
+      "pass": true
+    },
+    {
+      "label": "unqualified added edge",
+      "qid": "Q01",
+      "state": "UNRESOLVED",
+      "reason": "UNQUALIFIED_EDGE",
+      "detail": {
+        "id": "NH-CRIMINAL"
+      },
+      "candidates": [],
+      "selected": [],
+      "expectedReason": "UNQUALIFIED_EDGE",
+      "pass": true
+    },
+    {
+      "label": "changed event type",
+      "qid": "Q13",
+      "state": "UNRESOLVED",
+      "reason": "EVENT_CONFLICT",
+      "detail": {
+        "cue": "act",
+        "supplied": "retrieval"
+      },
+      "candidates": [],
+      "selected": [],
+      "expectedReason": "EVENT_CONFLICT",
+      "pass": true
+    },
+    {
+      "label": "missing transition record",
+      "qid": "Q14",
+      "state": "UNRESOLVED",
+      "reason": "MISSING_DEPENDENCY",
+      "detail": {
+        "id": "FR-TRANSITION"
+      },
+      "candidates": [
+        "FR-CAPACITY-2018"
+      ],
+      "selected": [],
+      "expectedReason": "MISSING_DEPENDENCY",
+      "pass": true
+    }
+  ],
+  "blindSpot": {
+    "label": "wrong supplied scope without explicit text cues",
+    "originalExpected": [
+      "NH-CRIMINAL"
+    ],
+    "state": "RESEARCH_CANDIDATE",
+    "reason": "BOUNDED_SELECTION_NOT_LEGAL_VERDICT",
+    "selected": [
+      "NH-FOUNDATION"
+    ],
+    "candidates": [
+      "NH-FOUNDATION"
+    ],
+    "detail": {
+      "witnessMatched": [],
+      "contextCueCoverage": {
+        "jurisdiction": [],
+        "scope": []
+      }
+    }
+  },
+  "commonMode": {
+    "label": "record and observation crosswalk both corrupted",
+    "originalExpected": [
+      "NH-MOTOR",
+      "NH-GENERAL",
+      "NH-CONTEXT"
+    ],
+    "status": "NOT_EXECUTED_COMMON_MODE",
+    "note": "Not independent trust; matching corrupted crosswalk cannot establish source truth."
+  }
+}

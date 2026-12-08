@@ -1,0 +1,73 @@
+{
+  "note": "Manually curated separate observation crosswalk from R005/R006, not independent authority or a cryptographic source proof. Original source links and bounded historical coverage. Frozen during mutations.",
+  "source_revision": "60f631fb396724eb8f67fba8f4d2934d91e58d47",
+  "records": {
+    "NH-MOTOR": {
+      "citation": "RSA 259:74",
+      "jurisdiction": "NH",
+      "scope": "motor",
+      "term": "person",
+      "links": [
+        "NH-GENERAL"
+      ],
+      "url": "https://gc.nh.gov/rsa/html/XXI/259/259-74.htm",
+      "relation": "incorporates"
+    },
+    "NH-GENERAL": {
+      "citation": "RSA 21:9",
+      "jurisdiction": "NH",
+      "scope": "general",
+      "term": "person",
+      "links": [
+        "NH-CONTEXT"
+      ],
+      "url": "https://gc.nh.gov/rsa/html/I/21/21-9.htm",
+      "relation": "qualified by construction rule"
+    },
+    "NH-CONTEXT": {
+      "citation": "RSA 21:1",
+      "jurisdiction": "NH",
+      "scope": "general",
+      "term": "construction",
+      "links": [],
+      "url": "https://gc.nh.gov/rsa/html/I/21/21-1.htm"
+    },
+    "FR-CAPACITY-2016": {
+      "citation": "Code civil 1145",
+      "jurisdiction": "FR",
+      "scope": "contract",
+      "term": "capacity",
+      "links": [
+        "FR-TRANSITION"
+      ],
+      "from": "2016-10-01",
+      "until": "2018-10-01",
+      "through": null,
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032041070/2018-05-06",
+      "relation": "transition evidence"
+    },
+    "FR-CAPACITY-2018": {
+      "citation": "Code civil 1145",
+      "jurisdiction": "FR",
+      "scope": "contract",
+      "term": "capacity",
+      "links": [
+        "FR-TRANSITION"
+      ],
+      "from": "2018-10-01",
+      "until": null,
+      "through": "2026-10-19",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036829833/2026-10-19",
+      "relation": "transition evidence"
+    },
+    "FR-TRANSITION": {
+      "citation": "Law 2018-287 art 16",
+      "jurisdiction": "FR",
+      "scope": "transition",
+      "term": "capacity",
+      "links": [],
+      "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000036828142/2018-10-01",
+      "event": "act"
+    }
+  }
+}
