@@ -1,0 +1,29 @@
+name: Validate fictional site fixtures
+
+on:
+  push:
+    paths:
+      - 'docs/**'
+      - 'tests/**'
+      - '.github/workflows/site-validation.yml'
+  pull_request:
+    paths:
+      - 'docs/**'
+      - 'tests/**'
+      - '.github/workflows/site-validation.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  synthetic-site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - run: node --version
+      - run: node --check docs/site.js
+      - run: node tests/site.test.cjs

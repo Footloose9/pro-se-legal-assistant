@@ -16,7 +16,10 @@ This repository retains its existing domain-specific declaration and documentati
 
 - Evidence classes: observed, reproduced, derived, proposed, unknown
 - Reproducible commands:
-  - Not established in this profile; see repository documentation.
+  - `node --check docs/site.js`
+  - `node tests/site.test.cjs`
+
+The commands passed in an isolated checkout of `b9885af0a26d19315737e8b69ae3a85f7a098093` with Node v24.22.1. The test exercises 10 fictional jurisdiction/date lookups and static site assertions, not real-law verification. The site workflow runs these commands without installing project dependencies, accessing user cases, or using provider credentials.
 
 ## Public/private boundary
 
