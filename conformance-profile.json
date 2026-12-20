@@ -53,7 +53,10 @@
       "proposed",
       "unknown"
     ],
-    "test_commands": [],
+    "test_commands": [
+      "node --check docs/site.js",
+      "node tests/site.test.cjs"
+    ],
     "last_reviewed_commit": "30ff138a0d3c91064a470dc0a87cd8be467b7edf",
     "limitations": [
       "This is not a legal-service certification or substitute for licensed counsel.",
