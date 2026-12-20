@@ -12,7 +12,7 @@
     "kind": "original",
     "upstream_refs": [],
     "local_changes_summary": "Profile added without changing domain behavior; existing repository declarations remain authoritative for domain-specific scope.",
-    "reviewed_commit": "05454c50f299fc8fdb28311a6fbe8593e1953539"
+    "reviewed_commit": "30ff138a0d3c91064a470dc0a87cd8be467b7edf"
   },
   "license": {
     "spdx_expression": null,
@@ -54,7 +54,7 @@
       "unknown"
     ],
     "test_commands": [],
-    "last_reviewed_commit": "05454c50f299fc8fdb28311a6fbe8593e1953539",
+    "last_reviewed_commit": "30ff138a0d3c91064a470dc0a87cd8be467b7edf",
     "limitations": [
       "This is not a legal-service certification or substitute for licensed counsel.",
       "Claims must remain bounded by jurisdiction, date, authority, and source quality."
@@ -63,8 +63,8 @@
   "governance": {
     "security_policy": "SECURITY.md",
     "contributing": "CONTRIBUTING.md",
-    "citation": "CITATION.cff",
-    "codeowners": ".github/CODEOWNERS",
+    "citation": null,
+    "codeowners": null,
     "integrity_review": "not-reviewed"
   }
 }
