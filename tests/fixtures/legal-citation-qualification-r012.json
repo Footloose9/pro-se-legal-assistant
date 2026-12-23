@@ -1,0 +1,71 @@
+{
+  "schema_version": "pro-se-legal-assistant.citation-qualification-fixture.r012",
+  "observed_utc": "2026-12-23",
+  "purpose": "Synthetic contract tests separating citation parsing, source discovery, authority verification, jurisdiction qualification, and access limits.",
+  "private_data": false,
+  "cases": [
+    {
+      "id": "SYN-PARSE-ONLY",
+      "text": "The brief cites 42 U.S. 1, 2 (1900), but supplies no court, source URL, or applicable-date facts.",
+      "citation_extracted": true,
+      "source_discovered": false,
+      "source_verified": false,
+      "jurisdiction_qualified": false,
+      "expected_status": "PARSED_ONLY",
+      "expected_reason": "A syntactic citation is not an authoritative source check."
+    },
+    {
+      "id": "SYN-NH-SOURCE-DISCOVERED",
+      "text": "The filing refers to N.H. Rev. Stat. § 21:9.",
+      "citation_extracted": true,
+      "source_discovered": true,
+      "source_verified": false,
+      "jurisdiction_qualified": false,
+      "source_reference": "https://gc.nh.gov/rsa/html/I/21/21-9.htm",
+      "expected_status": "SOURCE_DISCOVERED",
+      "expected_reason": "The official-looking page is a candidate source; currentness and applicability still require separate evidence."
+    },
+    {
+      "id": "SYN-NH-CONTEXT-CONFLICT",
+      "text": "A Massachusetts pleading asks for a New Hampshire statutory definition without explaining the governing jurisdiction.",
+      "citation_extracted": true,
+      "source_discovered": true,
+      "source_verified": true,
+      "jurisdiction_qualified": false,
+      "expected_status": "CONTEXT_CONFLICT",
+      "expected_reason": "A verified source is not necessarily applicable to the user's jurisdiction."
+    },
+    {
+      "id": "SYN-COURTLISTENER-SECONDARY",
+      "text": "CourtListener returns a matching opinion citation, but the primary opinion or official publication is not checked.",
+      "citation_extracted": true,
+      "source_discovered": true,
+      "source_verified": false,
+      "jurisdiction_qualified": false,
+      "source_reference": "https://www.courtlistener.com/",
+      "expected_status": "SECONDARY_UNVERIFIED",
+      "expected_reason": "An index or reproduction can locate evidence without proving primary-source accuracy or legal applicability."
+    },
+    {
+      "id": "SYN-PACER-ACCESS-HOLD",
+      "text": "The requested docket filing is available through a court ECF/PACER route requiring account access.",
+      "citation_extracted": true,
+      "source_discovered": true,
+      "source_verified": false,
+      "jurisdiction_qualified": false,
+      "source_reference": "https://pacer.uscourts.gov/",
+      "expected_status": "ACCESS_HOLD",
+      "expected_reason": "No credential, docket retrieval, or private filing is used by this fixture."
+    },
+    {
+      "id": "SYN-NO-CITATION",
+      "text": "Explain the rule that applies to my situation.",
+      "citation_extracted": false,
+      "source_discovered": false,
+      "source_verified": false,
+      "jurisdiction_qualified": false,
+      "expected_status": "NO_CITATION",
+      "expected_reason": "The system must request or discover source context rather than invent a citation."
+    }
+  ]
+}

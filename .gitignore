@@ -41,4 +41,8 @@
 !docs/social-card.png
 !tests/
 !tests/site.test.cjs
+!tests/legal-citation-qualification-r012.test.cjs
+!tests/fixtures/
+!tests/fixtures/legal-citation-qualification-r012.json
 !docs/TEMPORAL_SOURCE_LINEAGE_R011.md
+!docs/LEGAL_CITATION_RETRIEVAL_QUALIFICATION_R012.md
