@@ -54,6 +54,7 @@ The repository is public, but **publication alone does not constitute an open-so
 - [Scope and jurisdiction](docs/PROJECT_SCOPE.md)
 - [Development roadmap and acceptance criteria](docs/ROADMAP.md)
 - [Legal verification and evaluation requirements](docs/VERIFICATION_AND_SAFETY.md)
+- [Independent legal-evidence qualification gate](docs/LEGAL_EVIDENCE_QUALIFICATION_GATE_R013.md)
 - [Existing public-source research and reuse qualification](docs/RESEARCH_AND_PRIOR_ART.md)
 - [Proposed jurisdiction-adaptive legal-information model](docs/LEGAL_INFORMATION_MODEL.md)
 - [Public/private boundary](docs/PUBLIC_PRIVATE_BOUNDARY.md)
