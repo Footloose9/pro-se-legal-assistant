@@ -11,9 +11,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - name: Verify repository and workflow syntax
         run: |
           set -euo pipefail
-          python3 -m unittest discover -s tests
+          node --test tests/*.test.cjs
           ruby -ryaml -e 'Dir.glob(".github/workflows/*.yml").each { |f| YAML.parse_file(f) }'
           git diff --check
