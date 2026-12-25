@@ -15,3 +15,5 @@ for(const m of script.matchAll(/getElementById\("([^"]+)"\)/g))assert.ok(ids.inc
 assert.ok(!/\b(fetch|XMLHttpRequest|localStorage|sessionStorage)\s*\(/.test(script));
 assert.ok(!/<script[^>]+src="https?:/i.test(html));assert.ok(html.includes('lang="en"'));
 console.log("10 fictional lookup cases and static anchor, label, script-target and dependency checks passed.");
+
+require("./definition-resolver.test.cjs");
