@@ -1,0 +1,56 @@
+{
+  "schema_version": "public-integrity.federation-capabilities.v1",
+  "repository": "Footloose9/pro-se-legal-assistant",
+  "default_branch": "main",
+  "role": "jurisdiction-aware legal research domain track",
+  "side_effect_policy": "manual-opt-in",
+  "surfaces": [
+    {
+      "kind": "documentation",
+      "path": "docs",
+      "visibility": "public"
+    },
+    {
+      "kind": "research",
+      "path": "research",
+      "visibility": "public"
+    },
+    {
+      "kind": "tests",
+      "path": "tests",
+      "visibility": "public"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "pro-se-site-tests",
+      "kind": "native-ci",
+      "path": "tests",
+      "command": "node --test tests/*.test.cjs",
+      "runtime": "node22",
+      "side_effects": "local-output-only"
+    },
+    {
+      "id": "pro-se-workflow-syntax",
+      "kind": "native-ci",
+      "path": ".github/workflows",
+      "command": "ruby -ryaml -e 'Dir.glob(\".github/workflows/*.yml\").each { |f| YAML.parse_file(f) }'",
+      "runtime": "ruby",
+      "side_effects": "none"
+    },
+    {
+      "id": "pro-se-diff-hygiene",
+      "kind": "validator",
+      "path": ".git",
+      "command": "git diff --check",
+      "runtime": "git",
+      "side_effects": "none"
+    }
+  ],
+  "dogfood": {
+    "mode": "contract-first",
+    "fixture_policy": "central-synthetic-fixtures",
+    "consumer_selection": "central-federation-manifest",
+    "promotion": "never-implicit"
+  }
+}
