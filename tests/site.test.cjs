@@ -17,3 +17,4 @@ assert.ok(!/<script[^>]+src="https?:/i.test(html));assert.ok(html.includes('lang
 console.log("10 fictional lookup cases and static anchor, label, script-target and dependency checks passed.");
 
 require("./definition-resolver.test.cjs");
+require("./jurisdiction-neutral-model-r001.test.cjs");
