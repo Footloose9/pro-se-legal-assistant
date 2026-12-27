@@ -1,0 +1,328 @@
+{
+  "schema_version": "pro-se-legal-assistant.jurisdiction-neutral-model.r001",
+  "observed_on": "2026-12-26",
+  "private_data": false,
+  "status": "synthetic_contract_only",
+  "identifier_policy": "internal_ids_are_not_official_ids",
+  "jurisdictions": [
+    {
+      "id": "jur:orchard",
+      "names": {
+        "en": "Orchard"
+      },
+      "languages": [
+        "en"
+      ],
+      "scope_note": "Fictional jurisdiction used only to test separation."
+    },
+    {
+      "id": "jur:harbor",
+      "names": {
+        "en": "Harbor"
+      },
+      "languages": [
+        "en"
+      ],
+      "scope_note": "Fictional jurisdiction used only to test separation."
+    }
+  ],
+  "institutions": [
+    {
+      "id": "institution:orchard-council",
+      "jurisdiction": "jur:orchard",
+      "kind": "fictional_issuer"
+    },
+    {
+      "id": "institution:harbor-assembly",
+      "jurisdiction": "jur:harbor",
+      "kind": "fictional_issuer"
+    }
+  ],
+  "works": [
+    {
+      "id": "work:orchard-vehicle-code",
+      "jurisdiction": "jur:orchard",
+      "issuer": "institution:orchard-council",
+      "kind": "fictional_code",
+      "aliases": [
+        {
+          "scheme": "internal",
+          "value": "ORC"
+        }
+      ]
+    },
+    {
+      "id": "work:harbor-vehicle-code",
+      "jurisdiction": "jur:harbor",
+      "issuer": "institution:harbor-assembly",
+      "kind": "fictional_code",
+      "aliases": [
+        {
+          "scheme": "internal",
+          "value": "HVC"
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "id": "expression:orchard-v1",
+      "work": "work:orchard-vehicle-code",
+      "language": "en",
+      "version": "1",
+      "authoritative_status": "fictional-authoritative",
+      "valid_from": "2020-01-01",
+      "valid_until": "2025-01-01"
+    },
+    {
+      "id": "expression:orchard-v2",
+      "work": "work:orchard-vehicle-code",
+      "language": "en",
+      "version": "2",
+      "authoritative_status": "fictional-authoritative",
+      "valid_from": "2025-01-01",
+      "valid_until": null
+    },
+    {
+      "id": "expression:harbor-v1",
+      "work": "work:harbor-vehicle-code",
+      "language": "en",
+      "version": "1",
+      "authoritative_status": "fictional-authoritative",
+      "valid_from": "2020-01-01",
+      "valid_until": "2025-01-01"
+    },
+    {
+      "id": "expression:harbor-v2",
+      "work": "work:harbor-vehicle-code",
+      "language": "en",
+      "version": "2",
+      "authoritative_status": "fictional-authoritative",
+      "valid_from": "2025-01-01",
+      "valid_until": null
+    }
+  ],
+  "manifestations": [
+    {
+      "id": "manifestation:orchard-v1",
+      "expression": "expression:orchard-v1",
+      "source_locator": "synthetic://orchard/code/v1",
+      "media_type": "text/plain",
+      "bytes_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "observed_on": "2026-12-26",
+      "rights_record": "rights:orchard"
+    },
+    {
+      "id": "manifestation:orchard-v2",
+      "expression": "expression:orchard-v2",
+      "source_locator": "synthetic://orchard/code/v2",
+      "media_type": "text/plain",
+      "bytes_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+      "observed_on": "2026-12-26",
+      "rights_record": "rights:orchard"
+    },
+    {
+      "id": "manifestation:harbor-v1",
+      "expression": "expression:harbor-v1",
+      "source_locator": "synthetic://harbor/code/v1",
+      "media_type": "text/plain",
+      "bytes_sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+      "observed_on": "2026-12-26",
+      "rights_record": "rights:harbor"
+    },
+    {
+      "id": "manifestation:harbor-v2",
+      "expression": "expression:harbor-v2",
+      "source_locator": "synthetic://harbor/code/v2",
+      "media_type": "text/plain",
+      "bytes_sha256": "4444444444444444444444444444444444444444444444444444444444444444",
+      "observed_on": "2026-12-26",
+      "rights_record": "rights:harbor"
+    }
+  ],
+  "provisions": [
+    {
+      "id": "provision:orchard-v1-art-1",
+      "expression": "expression:orchard-v1",
+      "source_anchor": "art-1",
+      "ordered_path": [
+        "art-1"
+      ],
+      "exact_text": "A vehicle is a bicycle.",
+      "manifestation": "manifestation:orchard-v1"
+    },
+    {
+      "id": "provision:orchard-v2-art-1",
+      "expression": "expression:orchard-v2",
+      "source_anchor": "art-1",
+      "ordered_path": [
+        "art-1"
+      ],
+      "exact_text": "A vehicle is a bicycle or cart.",
+      "manifestation": "manifestation:orchard-v2"
+    },
+    {
+      "id": "provision:harbor-v1-art-1",
+      "expression": "expression:harbor-v1",
+      "source_anchor": "art-1",
+      "ordered_path": [
+        "art-1"
+      ],
+      "exact_text": "A vehicle is a boat.",
+      "manifestation": "manifestation:harbor-v1"
+    },
+    {
+      "id": "provision:harbor-v2-art-1",
+      "expression": "expression:harbor-v2",
+      "source_anchor": "art-1",
+      "ordered_path": [
+        "art-1"
+      ],
+      "exact_text": "A vehicle is a boat or ferry.",
+      "manifestation": "manifestation:harbor-v2"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "definition:orchard-v1-vehicle",
+      "term": "vehicle",
+      "language": "en",
+      "jurisdiction": "jur:orchard",
+      "scope": "traffic",
+      "defining_provision": "provision:orchard-v1-art-1",
+      "valid_from": "2020-01-01",
+      "valid_until": "2025-01-01",
+      "text": "bicycle",
+      "source": "synthetic://orchard/code/v1#art-1",
+      "source_qualified": true,
+      "applicability_qualified": true
+    },
+    {
+      "id": "definition:orchard-v2-vehicle",
+      "term": "vehicle",
+      "language": "en",
+      "jurisdiction": "jur:orchard",
+      "scope": "traffic",
+      "defining_provision": "provision:orchard-v2-art-1",
+      "valid_from": "2025-01-01",
+      "valid_until": null,
+      "text": "bicycle or cart",
+      "source": "synthetic://orchard/code/v2#art-1",
+      "source_qualified": true,
+      "applicability_qualified": true
+    },
+    {
+      "id": "definition:harbor-v1-vehicle",
+      "term": "vehicle",
+      "language": "en",
+      "jurisdiction": "jur:harbor",
+      "scope": "traffic",
+      "defining_provision": "provision:harbor-v1-art-1",
+      "valid_from": "2020-01-01",
+      "valid_until": "2025-01-01",
+      "text": "boat",
+      "source": "synthetic://harbor/code/v1#art-1",
+      "source_qualified": true,
+      "applicability_qualified": true
+    },
+    {
+      "id": "definition:harbor-v2-vehicle",
+      "term": "vehicle",
+      "language": "en",
+      "jurisdiction": "jur:harbor",
+      "scope": "traffic",
+      "defining_provision": "provision:harbor-v2-art-1",
+      "valid_from": "2025-01-01",
+      "valid_until": null,
+      "text": "boat or ferry",
+      "source": "synthetic://harbor/code/v2#art-1",
+      "source_qualified": true,
+      "applicability_qualified": true
+    }
+  ],
+  "authority_relations": [
+    {
+      "id": "relation:orchard-distinguishes-harbor",
+      "subject": "work:orchard-vehicle-code",
+      "predicate": "distinguishes",
+      "object": "work:harbor-vehicle-code",
+      "scope": "traffic",
+      "evidence": "synthetic://relation/1",
+      "status": "asserted-for-fixture"
+    },
+    {
+      "id": "relation:orchard-amends-own-work",
+      "subject": "expression:orchard-v2",
+      "predicate": "amends",
+      "object": "expression:orchard-v1",
+      "scope": "traffic",
+      "evidence": "synthetic://relation/2",
+      "status": "asserted-for-fixture"
+    }
+  ],
+  "rights_records": [
+    {
+      "id": "rights:orchard",
+      "source": "synthetic://orchard",
+      "permission": "synthetic-only",
+      "status": "synthetic-cleared",
+      "redistribution": "fixture-only"
+    },
+    {
+      "id": "rights:harbor",
+      "source": "synthetic://harbor",
+      "permission": "synthetic-only",
+      "status": "synthetic-cleared",
+      "redistribution": "fixture-only"
+    }
+  ],
+  "akn_crosswalk": [
+    {
+      "model_field": "work",
+      "candidate": "FRBRWork",
+      "preservation": "retain internal identity and assigned aliases separately",
+      "limitation": "does not create an official identifier"
+    },
+    {
+      "model_field": "expression",
+      "candidate": "FRBRExpression",
+      "preservation": "retain language and version interval",
+      "limitation": "does not decide legal applicability"
+    },
+    {
+      "model_field": "provision",
+      "candidate": "AKN structural element with eId/wId",
+      "preservation": "retain source anchor and exact text",
+      "limitation": "schema validity does not prove legal meaning"
+    },
+    {
+      "model_field": "definition",
+      "candidate": "definitionHead/definitionBody",
+      "preservation": "retain term, defining provision and scope",
+      "limitation": "an operative rule is not automatically a lexical definition"
+    },
+    {
+      "model_field": "provenance",
+      "candidate": "PROV-O qualified derivation",
+      "preservation": "retain source and transformation observations",
+      "limitation": "provenance does not establish authority or rights"
+    }
+  ],
+  "unresolved_cases": [
+    {
+      "id": "missing-event-date",
+      "expected": "UNKNOWN",
+      "reason": "retrieval date cannot substitute for applicability date"
+    },
+    {
+      "id": "overlapping-qualified-intervals",
+      "expected": "CONFLICT",
+      "reason": "distinct qualified texts must not be silently selected"
+    },
+    {
+      "id": "uncertain-boundary",
+      "expected": "UNKNOWN",
+      "reason": "unknown interval boundary is not an implicit open interval"
+    }
+  ]
+}
