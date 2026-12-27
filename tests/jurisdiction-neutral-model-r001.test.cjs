@@ -95,7 +95,7 @@ const uncertain = [...records, {
   ...records[1],
   id: "definition:orchard-uncertain",
   valid_from: "unknown",
-  text: "uncertain alternative"
+  text: records[1].text
 }];
 const unknown = resolveDefinition(uncertain, {
   term: "vehicle",
