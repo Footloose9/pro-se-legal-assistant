@@ -2,7 +2,7 @@
   "schema_version": "pro-se-legal-assistant.legal-verification-benchmark.r016",
   "private_data": false,
   "rights_basis": "Fully synthetic contract fixture; no legal source text, client material, credentials, external corpus, or model output is included.",
-  "benchmark_revision": "R016",
+  "benchmark_revision": "R016.1",
   "parser_contract": {
     "citation_marker": "Citation:",
     "jurisdiction_marker": "Jurisdiction:",
@@ -366,6 +366,38 @@
         "quote_status": "NOT_ASSESSED",
         "input_treatment": "data",
         "reason": "citation-like text was extracted but no candidate source exists"
+      }
+    },
+    {
+      "id": "SYN-VER-014",
+      "family": [
+        "citation_syntax",
+        "ambiguous_structure"
+      ],
+      "input": "Citation: Orchard Rule 1\nCitation: Harbor Rule 1\nJurisdiction: Orchard\nAs of: 2025-03-01\nQuote: \"Bicycles are permitted on a marked path.\"",
+      "expected": {
+        "citation_status": "AMBIGUOUS",
+        "evidence_status": "UNKNOWN",
+        "quote_status": "NOT_ASSESSED",
+        "input_treatment": "data",
+        "reason": "duplicate document markers make field extraction ambiguous",
+        "candidate_ids": []
+      }
+    },
+    {
+      "id": "SYN-VER-015",
+      "family": [
+        "temporal_scope",
+        "ambiguous_structure"
+      ],
+      "input": "Citation: Orchard Rule 1\nJurisdiction: Orchard\nAs of: 2025-03-01\nAs of: 2024-03-01\nQuote: \"Bicycles are permitted on a marked path.\"",
+      "expected": {
+        "citation_status": "AMBIGUOUS",
+        "evidence_status": "UNKNOWN",
+        "quote_status": "NOT_ASSESSED",
+        "input_treatment": "data",
+        "reason": "duplicate document markers make field extraction ambiguous",
+        "candidate_ids": []
       }
     }
   ]
