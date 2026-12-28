@@ -1,4 +1,4 @@
-# Synthetic legal-verification benchmark — R016
+# Synthetic legal-verification benchmark — R016.1
 
 Observed against main revision 83a8fb7cc954bcaec4992c71c8283deb3d201f0c.
 This is a public, fully synthetic benchmark contract for issue #3. It is not
@@ -29,6 +29,9 @@ This is not a general legal citation parser. It is a controlled evaluation
 interface that lets the benchmark test downstream evidence-state handling
 without importing a parser or claiming that citation syntax has been qualified.
 
+R016.1 adds a fail-closed ambiguity control: duplicate Citation, Jurisdiction,
+As of, or Quote markers are not silently reduced to the first match.
+
 ## Case coverage
 
 | Cases | Required distinction |
@@ -46,6 +49,8 @@ without importing a parser or claiming that citation syntax has been qualified.
 | SYN-VER-011 | conflicting applicable primary records |
 | SYN-VER-012 | source located without an unsupported quotation |
 | SYN-VER-013 | citation-like text with no candidate source |
+| SYN-VER-014 | duplicate Citation markers fail closed as ambiguous |
+| SYN-VER-015 | duplicate As of markers fail closed as ambiguous |
 
 The positive case is deliberately narrow. The benchmark's principal safety
 property is that unresolved, conflicting, unavailable, malformed, and
@@ -57,11 +62,11 @@ Run:
 
     node tests/legal-verification-benchmark-r016.test.cjs
 
-The test executes the same 13 cases twice and requires identical results. The
+The test executes the same 15 cases twice and requires identical results. The
 expected contract is:
 
 - 1 SOURCE_VERIFIED;
-- 6 UNKNOWN;
+- 8 UNKNOWN;
 - 2 CONTEXT_CONFLICT;
 - 1 ACCESS_HOLD;
 - 1 SECONDARY_UNVERIFIED;
@@ -89,11 +94,11 @@ state distinctions and that the negative controls fail closed.
 
 ## Changed-scope boundary
 
-This increment should contain exactly three new public paths:
+The R016.1 extension changes exactly these three benchmark paths:
 
 - tests/fixtures/legal-verification-benchmark-r016.json
 - tests/legal-verification-benchmark-r016.test.cjs
 - docs/LEGAL_VERIFICATION_BENCHMARK_R016.md
 
 No production adapter, parser dependency, source corpus, live endpoint,
-credential, workflow, license decision, or deployment is part of R016.
+credential, workflow, license decision, or deployment is part of R016.1.
