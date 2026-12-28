@@ -11,8 +11,8 @@
   "lineage": {
     "kind": "original",
     "upstream_refs": [],
-    "local_changes_summary": "Profile added without changing domain behavior; existing repository declarations remain authoritative for domain-specific scope.",
-    "reviewed_commit": "30ff138a0d3c91064a470dc0a87cd8be467b7edf"
+    "local_changes_summary": "Profile refreshed to bind its review pointers to current main; no domain behavior, license status, or publication status is changed.",
+    "reviewed_commit": "8970a57db1d52cd3d5704a12c5cdaf98192d5503"
   },
   "license": {
     "spdx_expression": null,
@@ -57,7 +57,7 @@
       "node --check docs/site.js",
       "node tests/site.test.cjs"
     ],
-    "last_reviewed_commit": "30ff138a0d3c91064a470dc0a87cd8be467b7edf",
+    "last_reviewed_commit": "8970a57db1d52cd3d5704a12c5cdaf98192d5503",
     "limitations": [
       "This is not a legal-service certification or substitute for licensed counsel.",
       "Claims must remain bounded by jurisdiction, date, authority, and source quality."
