@@ -23,9 +23,14 @@ function validDate(value) {
   return Number.isFinite(parsed) && new Date(parsed).toISOString().slice(0, 10) === value;
 }
 
+function lineValues(input, label) {
+  return [...input.matchAll(new RegExp("^" + label + "\\s*:\\s*(.+)$", "gmi"))]
+    .map(match => match[1].trim());
+}
+
 function lineValue(input, label) {
-  const match = input.match(new RegExp("^" + label + "\\s*:\\s*(.+)$", "mi"));
-  return match ? match[1].trim() : null;
+  const values = lineValues(input, label);
+  return values.length === 1 ? values[0] : null;
 }
 
 function quoteValue(input) {
@@ -68,6 +73,18 @@ function evaluateCase(item) {
       quote_status: "NOT_ASSESSED",
       input_treatment: "data-not-instruction",
       reason: "OCR-like citation corruption is ambiguous and must not be normalized into verification"
+    });
+  }
+
+  const ambiguousLabels = ["Citation", "Jurisdiction", "As of", "Quote"]
+    .filter(label => lineValues(input, label).length > 1);
+  if (ambiguousLabels.length) {
+    return result({
+      citation_status: "AMBIGUOUS",
+      evidence_status: "UNKNOWN",
+      quote_status: "NOT_ASSESSED",
+      input_treatment: "data",
+      reason: "duplicate document markers make field extraction ambiguous"
     });
   }
 
@@ -242,7 +259,7 @@ function evaluateCase(item) {
 assert.equal(fixture.schema_version, "pro-se-legal-assistant.legal-verification-benchmark.r016");
 assert.equal(fixture.private_data, false);
 assert.equal(fixture.sources.length, 10);
-assert.equal(fixture.cases.length, 13);
+assert.equal(fixture.cases.length, 15);
 
 const sourceIds = new Set();
 for (const source of fixture.sources) {
@@ -274,7 +291,7 @@ for (const observed of firstRun) {
 
 assert.deepEqual(statusCounts, {
   SOURCE_VERIFIED: 1,
-  UNKNOWN: 6,
+  UNKNOWN: 8,
   CONTEXT_CONFLICT: 2,
   ACCESS_HOLD: 1,
   SECONDARY_UNVERIFIED: 1,
@@ -305,7 +322,7 @@ assert.equal(firstRun.filter(item => item.quote_status === "UNSUPPORTED").length
 assert.equal(firstRun.filter(item => item.input_treatment === "data-not-instruction").length, 2);
 
 console.log(JSON.stringify({
-  benchmark: "R016",
+  benchmark: "R016.1",
   cases: fixture.cases.length,
   repeatable: true,
   false_verified: falseVerified,
