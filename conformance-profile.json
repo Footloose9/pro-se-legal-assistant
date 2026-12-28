@@ -11,7 +11,7 @@
   "lineage": {
     "kind": "original",
     "upstream_refs": [],
-    "local_changes_summary": "Profile refreshed to bind its review pointers to current main; no domain behavior, license status, or publication status is changed.",
+    "local_changes_summary": "Profile refreshed as metadata only. reviewed_commit and last_reviewed_commit identify the latest reviewed domain-content revision; they intentionally exclude this profile-only refresh commit and are not assertions that the profile file's commit equals repository HEAD.",
     "reviewed_commit": "8970a57db1d52cd3d5704a12c5cdaf98192d5503"
   },
   "license": {
@@ -60,7 +60,8 @@
     "last_reviewed_commit": "8970a57db1d52cd3d5704a12c5cdaf98192d5503",
     "limitations": [
       "This is not a legal-service certification or substitute for licensed counsel.",
-      "Claims must remain bounded by jurisdiction, date, authority, and source quality."
+      "Claims must remain bounded by jurisdiction, date, authority, and source quality.",
+      "The review pointers identify the latest reviewed domain-content revision, not the repository's current metadata commit; a profile-only refresh does not advance them."
     ]
   },
   "governance": {
